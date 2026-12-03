@@ -546,5 +546,91 @@ export const LEARN = {
         `
       }
     ]
+  },
+  indian: {
+    es: [
+      {
+        h: 'Dos capas: unidades fijas y día desigual',
+        html: `
+          <p>En el mundo hindú conviven <strong>dos capas</strong>. Las <strong>unidades de medida son fijas</strong>: 1 nāḍī/ghaṭikā = 24 min; 1 muhūrta = 2 ghaṭikās = 48 min; 30 muhūrtas = el día completo de 24 h. Lo que varía con la estación es <strong>cuántas unidades caben</strong> en el día de luz y en la noche.</p>
+          <p>El <em>Arthaśāstra</em> 2.20 describe la nālikā, iguala 2 nālikās a 1 muhūrta y da 15 muhūrtas de día y 15 de noche en el equinoccio; a lo largo de seis meses uno aumenta hasta 3 y el otro disminuye otros 3: el día va de <strong>12 a 18 muhūrtas</strong>. El <em>Vedāṅga-jyotiṣa</em> da la progresión 12 + 2n/61 muhūrtas (n = días desde el solsticio de invierno, simétrica en el segundo semestre): también de 12 a 18. Mandadi et al. (2025) sitúan esa fórmula en latitudes de ~27‑29° N.</p>
+          <p>El <em>Sūrya-Siddhānta</em> se menciona aquí solo de pasada: calcula la diferencia ascensional (<em>cara</em>) a partir de la declinación y la latitud. En esta revisión el pasaje se vio solo en fragmentos, de modo que no se reproduce su cálculo ni se incluye una edición verificada en la bibliografía.</p>
+          <p class="hp-src">Fuentes: Kauṭilya/Shamasastry 1915 (Arthaśāstra 2.20); Mandadi et al. 2025.</p>
+        `
+      },
+      {
+        h: 'Yama y pahar: cuatro y cuatro',
+        html: `
+          <p>El <strong>yama</strong> es la cuarta parte del día de luz o de la noche: 4 yamas de la salida a la puesta y 4 de la puesta a la siguiente salida. Es un reparto <strong>proporcional</strong>: en verano el yama diurno es más largo que en invierno; el de la noche, más corto.</p>
+          <p>El <em>pahar</em> aparece a veces como otro nombre del yama y a veces como ocho partes de tres horas contadas desde la salida del sol, sin atender a la puesta. <strong>Las fuentes discrepan</strong>: no hay acuerdo sobre si en la vida cotidiana se usaban cuatro partes proporcionales o tres horas fijas. Esta pestaña calcula los 4 + 4 yamas proporcionales y deja el resto como incierto.</p>
+          <p class="hp-src">Fuente: informe de fuentes, §2.2 (revisión de fuentes divulgativas; caso marcado como incierto).</p>
+        `
+      },
+      {
+        h: 'Octavos con nombre: Rahu Kalam, Yamaganda y Gulika',
+        html: `
+          <p>Los sitios de panchang presentan Rahu Kalam, Yamaganda y Gulika como <strong>un octavo del día de luz</strong>, y cuál octavo depende del día de la semana (índice 0 = domingo). Las tablas que muestra esta pestaña siguen esos sitios: son <strong>tradición popular reciente</strong>, no un texto clásico verificado.</p>
+          <p>En la revisión, <strong>Rahu Kalam no aparece en los textos clásicos consultados</strong>; la crítica textual la ubica en una mención tardía y la tabla difundida en libros del siglo XX sin fuente. El BPHS nombra Yamaghaṇṭaka y Gulika, visto solo en fragmentos; la equivalencia con Yamaganda no está verificada. Por eso los tres se rotulan igual en la interfaz y no se presentan como norma antigua.</p>
+          <p class="hp-src">Fuente: informe de fuentes, §2.2 (sitios de panchang y crítica textual, marcados como [S]; no se agregaron fuentes nuevas a la bibliografía por esta afirmación).</p>
+        `
+      },
+      {
+        h: 'Choghadiya: ocho y ocho',
+        html: `
+          <p>La <strong>Choghadiya</strong> divide el día en 8 partes y la noche en 8. Esta pestaña muestra solo esa división, numerada, con el rótulo de <strong>tradición popular reciente</strong>. Los nombres y las calidades asignadas a cada parte según el día de la semana vienen de sitios de panchang no verificados en esta revisión y por eso no se muestran.</p>
+          <p class="hp-src">Fuente: informe de fuentes, §2.2 (uso popular actual, sin texto clásico ni estudio académico verificado).</p>
+        `
+      },
+      {
+        h: 'Budista: qué cambia y qué no',
+        html: `
+          <p>Los calendarios budistas del sudeste asiático <strong>derivan del indio</strong>: comparten tithi, nakṣatra y los parámetros del Sūryasiddhānta reducido; el calendario tibetano añade además elementos chinos. No aportan horas proporcionales: sus unidades son <strong>fijas</strong> (pada/bat de 6 min, nāḍī/nayi de 24 min, nalika de 60 min).</p>
+          <p>Hay un caso «inverso»: el <strong>reloj popular tailandés</strong> reparte el día en 6 horas, en cuatro tramos (<em>mong, bai, thum, ti</em>), con la justificación de que, cerca del ecuador, el sol sale y se pone casi a la misma hora todo el año: allí la medida fija alcanza. En Birmania la intercalación de referencia es la <strong>metónica (7 meses en 19 años)</strong> —en Tailandia, Laos y Camboya rigen otras reglas—, pero <strong>hoy no hay reglas canónicas fijas</strong>: la decide un comité de calendaristas.</p>
+          <p class="hp-src">Fuentes: Gislén &amp; Eade 2019; Eade 2000; Northern Illinois University (SEAsite), «Thai time system: Overview».</p>
+        `
+      }
+    ],
+    en: [
+      {
+        h: 'Two layers: fixed units and unequal days',
+        html: `
+          <p>Two <strong>layers</strong> coexist in the Indian world. The <strong>units of measure are fixed</strong>: 1 nāḍī/ghaṭikā = 24 min; 1 muhūrta = 2 ghaṭikās = 48 min; 30 muhūrtas = the full 24-hour day. What varies with the season is <strong>how many units fit</strong> into the daylight and into the night.</p>
+          <p>The <em>Arthaśāstra</em> 2.20 describes the nālikā, equates 2 nālikās to 1 muhūrta, and gives 15 muhūrtas of day and 15 of night at the equinox; over six months one grows by up to 3 and the other shrinks by 3: the day runs from <strong>12 to 18 muhūrtas</strong>. The <em>Vedāṅga-jyotiṣa</em> gives 12 + 2n/61 muhūrtas (n = days since the winter solstice, symmetric in the second half): again 12 to 18. Mandadi et al. (2025) place that formula at latitudes of ~27‑29° N.</p>
+          <p>The <em>Sūrya-Siddhānta</em> is only mentioned in passing here: it computes the ascensional difference (<em>cara</em>) from declination and latitude. In this review the passage was seen only in fragments, so its calculation is not reproduced and no verified edition is included in the bibliography.</p>
+          <p class="hp-src">Sources: Kauṭilya/Shamasastry 1915 (Arthaśāstra 2.20); Mandadi et al. 2025.</p>
+        `
+      },
+      {
+        h: 'Yama and pahar: four and four',
+        html: `
+          <p>The <strong>yama</strong> is a quarter of the daylight or of the night: 4 yamas from sunrise to sunset and 4 from sunset to the next sunrise. It is a <strong>proportional</strong> division: in summer the daytime yama is longer than in winter, and the night one shorter.</p>
+          <p>The <em>pahar</em> is sometimes another name for the yama and sometimes eight three-hour parts counted from sunrise, ignoring sunset. <strong>The sources disagree</strong>: there is no agreement on whether four proportional parts or three fixed hours were used in everyday life. This tab computes the proportional 4 + 4 yamas and leaves the rest as uncertain.</p>
+          <p class="hp-src">Source: source report, §2.2 (review of popular sources; case marked as uncertain).</p>
+        `
+      },
+      {
+        h: 'Named octaves: Rahu Kalam, Yamaganda and Gulika',
+        html: `
+          <p>Panchang websites present Rahu Kalam, Yamaganda and Gulika as <strong>one eighth of the daylight</strong>, with the particular octave depending on the weekday (index 0 = Sunday). The tables shown here follow those websites: they are <strong>recent popular tradition</strong>, not a verified classical text.</p>
+          <p>In this review, <strong>Rahu Kalam does not appear in the classical texts consulted</strong>; a textual critique places its first mention later, and the widespread table appears in twentieth-century books without a source. The BPHS names Yamaghaṇṭaka and Gulika, seen only in fragments; the equivalence with Yamaganda is not verified. All three are therefore labelled the same way in the interface and are not presented as an ancient rule.</p>
+          <p class="hp-src">Source: source report, §2.2 (panchang websites and textual critique, marked [S]; no new sources were added to the bibliography for this claim).</p>
+        `
+      },
+      {
+        h: 'Choghadiya: eight and eight',
+        html: `
+          <p><strong>Choghadiya</strong> divides the day into 8 parts and the night into 8. This tab shows only that division, numbered, under the label <strong>recent popular tradition</strong>. The names and qualities assigned to each part by weekday come from panchang websites not verified in this review, so they are not shown.</p>
+          <p class="hp-src">Source: source report, §2.2 (current popular use, with no classical text or academic study verified).</p>
+        `
+      },
+      {
+        h: 'Buddhist: what changes and what does not',
+        html: `
+          <p>The Buddhist calendars of Southeast Asia <strong>derive from the Indian one</strong>: they share the tithi, the nakṣatra and the parameters of the reduced Sūryasiddhānta; the Tibetan calendar adds Chinese elements as well. They contribute no proportional hours: their units are <strong>fixed</strong> (pada/bat of 6 min, nāḍī/nayi of 24 min, nalika of 60 min).</p>
+          <p>There is an «inverse» case: the <strong>popular Thai clock</strong> divides the day into 6 hours, in four stretches (<em>mong, bai, thum, ti</em>), on the grounds that near the equator the sun rises and sets at nearly the same time all year: there, fixed hours suffice. In Burma the reference intercalation is the <strong>Metonic cycle (7 months in 19 years)</strong> —Thailand, Laos and Cambodia follow different rules—, but <strong>there are no fixed canonical rules today</strong>: a committee of calendar makers decides.</p>
+          <p class="hp-src">Sources: Gislén &amp; Eade 2019; Eade 2000; Northern Illinois University (SEAsite), «Thai time system: Overview».</p>
+        `
+      }
+    ]
   }
 };

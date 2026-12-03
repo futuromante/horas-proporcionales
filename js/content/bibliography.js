@@ -387,6 +387,46 @@ export const BIBLIOGRAPHY = [
     apa: 'Le Guen, O., & Pool Balam, L. I. (2012). No metaphorical timeline in gesture and cognition among Yucatec Mayas. <i>Frontiers in Psychology, 3</i>, Article 271. https://doi.org/10.3389/fpsyg.2012.00271',
     civ: ['maya'],
   },
+
+  // ============================================================================
+  // INDIAS / HINDÚ — solo fuentes [F] de INFORME-fuentes-calendarios.md §8
+  // (Sūrya-Siddhānta mencionado en Aprender, visto solo en fragmentos: NO va aquí)
+  // ============================================================================
+  {
+    id: 'britannica-hindu-calendar',
+    apa: 'Britannica Editors. (s. f.). <i>Hindu calendar</i>. En <i>Encyclopaedia Britannica</i>. https://www.britannica.com/science/Hindu-calendar',
+    civ: ['indian'],
+  },
+  {
+    id: 'kautilya-1915-arthasastra',
+    apa: "Kauṭilya. (1915). <i>Kautilya's Arthaśāstra</i> (R. Shamasastry, Trad.). [Libro 2, cap. 20: Measures of space and time]. Pramāṇa. https://indike.org/pramana/in.niti.artha.kautilya.2.20",
+    civ: ['indian'],
+  },
+  {
+    id: 'imd-rashtriya-panchanga',
+    apa: 'India Meteorological Department, Positional Astronomy Centre. (s. f.). <i>Rashtriya Panchanga: Explanation</i>. https://packolkata.imd.gov.in/panchang/en/explanation',
+    civ: ['indian'],
+  },
+  {
+    id: 'mandadi-2025-vedanga',
+    apa: 'Mandadi, V. R., Sooryanarayan, D. G., & Ramasubramanian, K. (2025). Insights from the computation of the duration of day in Vedāṅga‑jyotiṣa. <i>Indian Journal of History of Science, 60</i>, 349–357. https://doi.org/10.1007/s43539-025-00194-z',
+    civ: ['indian'],
+  },
+  {
+    id: 'gislen-eade-2019-se-asia',
+    apa: 'Gislén, L., & Eade, J. C. (2019). The calendars of Southeast Asia. 2: Burma, Thailand, Laos and Cambodia. <i>Journal of Astronomical History and Heritage, 22</i>(3), 417–430. https://classicaltheravada.org/uploads/short-url/2lYRTQVdorHFWxa61ieArZETvMd.pdf',
+    civ: ['indian'],
+  },
+  {
+    id: 'eade-2000-thai-interpolation',
+    apa: 'Eade, J. C. (2000). Rules for interpolation in the Thai calendar: Suriyayatra versus the Sasana. <i>Journal of the Siam Society, 88</i>(1–2), 195–203. https://thesiamsociety.org/wp-content/uploads/2000/03/JSS_088_0r_Eade_RulesForInterpolationInThaiCalendar.pdf',
+    civ: ['indian'],
+  },
+  {
+    id: 'niu-seasite-thai-time',
+    apa: 'Northern Illinois University, Center for Southeast Asian Studies. (s. f.). <i>Thai time system: Overview</i>. SEAsite. https://seasite.niu.edu/thai/ThaiTimeSystem/Overview.htm',
+    civ: ['indian'],
+  },
 ];
 
 // ============================================================================
@@ -405,6 +445,7 @@ export const BIB_UI = {
     filter_japanese: 'Japonés',
     filter_islamic: 'Islámico',
     filter_chinese: 'Chino',
+    filter_indian: 'Indias',
     filter_maya: 'Maya',
   },
   en: {
@@ -418,6 +459,7 @@ export const BIB_UI = {
     filter_japanese: 'Japanese',
     filter_islamic: 'Islamic',
     filter_chinese: 'Chinese',
+    filter_indian: 'Indic',
     filter_maya: 'Maya',
   },
   he: {
@@ -431,6 +473,7 @@ export const BIB_UI = {
     filter_japanese: 'יפני',
     filter_islamic: 'אסלאמי',
     filter_chinese: 'סיני',
+    filter_indian: 'הודו',
     filter_maya: 'מאיה',
   },
 };
