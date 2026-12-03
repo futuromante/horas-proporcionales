@@ -1,0 +1,105 @@
+{
+ "source": "India Meteorological Department, Positional Astronomy Centre. Rashtriya Panchang, \"Nirayana longitudes of Sun & Moon\", Chaitra-Vaisakha 1948 S.E. (2026), https://packolkata.imd.gov.in/panchang/en/longitude_sun, retrieved 2026-12-03. Epoch of tabulation not stated on the web page (presumably 5h30m IST = 0h UT; verify).",
+ "rows": [
+  {
+   "date": "2026-03-22",
+   "sunNirayanaDeg": 337.15,
+   "moonNirayanaDeg": 16.259444
+  },
+  {
+   "date": "2026-04-21",
+   "sunNirayanaDeg": 6.682778,
+   "moonNirayanaDeg": 55.385278
+  },
+  {
+   "date": "2026-03-23",
+   "sunNirayanaDeg": 338.142778,
+   "moonNirayanaDeg": 30.751944
+  },
+  {
+   "date": "2026-04-22",
+   "sunNirayanaDeg": 7.658889,
+   "moonNirayanaDeg": 69.990833
+  },
+  {
+   "date": "2026-03-24",
+   "sunNirayanaDeg": 339.135,
+   "moonNirayanaDeg": 45.196111
+  },
+  {
+   "date": "2026-04-23",
+   "sunNirayanaDeg": 8.634167,
+   "moonNirayanaDeg": 84.291111
+  },
+  {
+   "date": "2026-03-25",
+   "sunNirayanaDeg": 340.126667,
+   "moonNirayanaDeg": 59.519722
+  },
+  {
+   "date": "2026-04-24",
+   "sunNirayanaDeg": 9.609167,
+   "moonNirayanaDeg": 98.250556
+  },
+  {
+   "date": "2026-03-26",
+   "sunNirayanaDeg": 341.1175,
+   "moonNirayanaDeg": 73.672222
+  },
+  {
+   "date": "2026-04-25",
+   "sunNirayanaDeg": 10.583333,
+   "moonNirayanaDeg": 111.87
+  },
+  {
+   "date": "2026-03-27",
+   "sunNirayanaDeg": 342.107778,
+   "moonNirayanaDeg": 87.625
+  },
+  {
+   "date": "2026-04-26",
+   "sunNirayanaDeg": 11.557222,
+   "moonNirayanaDeg": 125.174444
+  },
+  {
+   "date": "2026-03-28",
+   "sunNirayanaDeg": 343.0975,
+   "moonNirayanaDeg": 101.366111
+  },
+  {
+   "date": "2026-04-27",
+   "sunNirayanaDeg": 12.530278,
+   "moonNirayanaDeg": 138.202778
+  },
+  {
+   "date": "2026-03-29",
+   "sunNirayanaDeg": 344.086389,
+   "moonNirayanaDeg": 114.895
+  },
+  {
+   "date": "2026-04-28",
+   "sunNirayanaDeg": 13.502778,
+   "moonNirayanaDeg": 150.995278
+  },
+  {
+   "date": "2026-03-30",
+   "sunNirayanaDeg": 345.074722,
+   "moonNirayanaDeg": 128.215278
+  },
+  {
+   "date": "2026-04-29",
+   "sunNirayanaDeg": 14.474722,
+   "moonNirayanaDeg": 163.589167
+  },
+  {
+   "date": "2026-03-31",
+   "sunNirayanaDeg": 346.0625,
+   "moonNirayanaDeg": 141.331389
+  },
+  {
+   "date": "2026-04-30",
+   "sunNirayanaDeg": 15.446111,
+   "moonNirayanaDeg": 176.015
+  }
+ ]
+}

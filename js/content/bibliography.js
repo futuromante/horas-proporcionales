@@ -389,7 +389,7 @@ export const BIBLIOGRAPHY = [
   },
 
   // ============================================================================
-  // INDIAS / HINDÚ — solo fuentes [F] de INFORME-fuentes-calendarios.md §8
+  // INDIAS / HINDÚ — fuentes [F] del informe y transcripciones lunares verificadas.
   // (Sūrya-Siddhānta mencionado en Aprender, visto solo en fragmentos: NO va aquí)
   // ============================================================================
   {
@@ -405,6 +405,21 @@ export const BIBLIOGRAPHY = [
   {
     id: 'imd-rashtriya-panchanga',
     apa: 'India Meteorological Department, Positional Astronomy Centre. (s. f.). <i>Rashtriya Panchanga: Explanation</i>. https://packolkata.imd.gov.in/panchang/en/explanation',
+    civ: ['indian'],
+  },
+  {
+    id: 'imd-tithi-nakshatra-names',
+    apa: 'India Meteorological Department, Positional Astronomy Centre. (s. f.). <i>Rashtriya Panchanga: Names of Tithis, Nakshatras, Yogas, Karanas and Rasis</i>. https://packolkata.imd.gov.in/panchang/en/tithi-nakshatra (URL de procedencia; copia local docs/reportes/fuentes/imd-tithi-nakshatra.txt consultada el 3/12/2026)',
+    civ: ['indian'],
+  },
+  {
+    id: 'meeus-1998-panchanga',
+    apa: 'Meeus, J. (1998). <i>Astronomical algorithms</i> (2nd ed.). Willmann-Bell. [Fuente de las fórmulas del cap. 47; tablas tomadas de la transcripción abierta de astronomia y contrastadas localmente con PyMeeus; libro no consultado directamente].',
+    civ: ['indian'],
+  },
+  {
+    id: 'astronomia-mit-moon-tables',
+    apa: 'commenthol. (s. f.). <i>astronomia</i> [Biblioteca JavaScript, licencia MIT; transcripción de las tablas del cap. 47 de Meeus]. https://github.com/commenthol/astronomia (URL solo como procedencia; copias locales consultadas el 3/12/2026: docs/reportes/fuentes/astronomia-moonposition.js y docs/reportes/fuentes/meeus-47-tables.json; no se consultó el repositorio remoto)',
     civ: ['indian'],
   },
   {
@@ -484,7 +499,7 @@ export const BIB_UI = {
     filter_japanese: 'Japanese',
     filter_islamic: 'Islamic',
     filter_chinese: 'Chinese',
-    filter_indian: 'Indic',
+    filter_indian: 'Indian',
     filter_maya: 'Maya',
   },
   he: {

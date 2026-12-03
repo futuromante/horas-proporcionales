@@ -11,7 +11,7 @@ export const UI = {
     appSubtitle: 'La hora a la medida de la luz',
     skip: 'Saltar al contenido',
     nav: { welcome: 'Bienvenida', compare: 'Comparar', hebrew: 'Hebreo', roman: 'Romano', canonical: 'Griego y monástico', japanese: 'Japonés', islamic: 'Islámico', chinese: 'Chino', indian: 'Indias', maya: 'Maya', bibliography: 'Bibliografía', settings: 'Ajustes' },
-    sec: { clock: 'Reloj', learn: 'Aprender', museum: 'Museo', zmanim: 'Zmanim', shabbat: 'Shabat', calendar: 'Calendario', prayers: 'Oraciones', date: 'Fecha romana', mayadate: 'Fechas', hindu: 'Hindú', sikh: 'Sikh', offices: 'Horas canónicas' },
+    sec: { clock: 'Reloj', learn: 'Aprender', museum: 'Museo', zmanim: 'Zmanim', shabbat: 'Shabat', calendar: 'Calendario', prayers: 'Oraciones', date: 'Fecha romana', mayadate: 'Fechas', hindu: 'Hindú', sikh: 'Sikh', panchanga: 'Panchanga', offices: 'Horas canónicas' },
     lang: 'Idioma', theme: 'Tema', themeAuto: 'Automático', themeLight: 'Claro', themeDark: 'Oscuro',
     loc: {
       title: 'Ubicación', gps: 'Usar mi ubicación (GPS)', search: 'Buscar ciudad', searchPh: 'Escribí una ciudad…',
@@ -41,8 +41,8 @@ export const UI = {
     appTitle: 'Proportional Hours',
     appSubtitle: 'Time measured by daylight',
     skip: 'Skip to content',
-    nav: { welcome: 'Welcome', compare: 'Compare', hebrew: 'Hebrew', roman: 'Roman', canonical: 'Greek & monastic', japanese: 'Japanese', islamic: 'Islamic', chinese: 'Chinese', indian: 'Indic', maya: 'Maya', bibliography: 'Bibliography', settings: 'Settings' },
-    sec: { clock: 'Clock', learn: 'Learn', museum: 'Museum', zmanim: 'Zmanim', shabbat: 'Shabbat', calendar: 'Calendar', prayers: 'Prayers', date: 'Roman date', mayadate: 'Dates', hindu: 'Hindu', sikh: 'Sikh', offices: 'Canonical hours' },
+    nav: { welcome: 'Welcome', compare: 'Compare', hebrew: 'Hebrew', roman: 'Roman', canonical: 'Greek & monastic', japanese: 'Japanese', islamic: 'Islamic', chinese: 'Chinese', indian: 'Indian', maya: 'Maya', bibliography: 'Bibliography', settings: 'Settings' },
+    sec: { clock: 'Clock', learn: 'Learn', museum: 'Museum', zmanim: 'Zmanim', shabbat: 'Shabbat', calendar: 'Calendar', prayers: 'Prayers', date: 'Roman date', mayadate: 'Dates', hindu: 'Hindu', sikh: 'Sikh', panchanga: 'Panchanga', offices: 'Canonical hours' },
     lang: 'Language', theme: 'Theme', themeAuto: 'Automatic', themeLight: 'Light', themeDark: 'Dark',
     loc: {
       title: 'Location', gps: 'Use my location (GPS)', search: 'Search city', searchPh: 'Type a city…',

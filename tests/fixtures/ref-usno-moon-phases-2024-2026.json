@@ -1,0 +1,301 @@
+{
+ "source": "U.S. Naval Observatory, Astronomical Applications Department. Phases of the Moon API (aa.usno.navy.mil/api/moon/phases/year), years 2024-2026, retrieved 2026-12-03. Times in UT, rounded to the minute.",
+ "phases": [
+  {
+   "phase": "new",
+   "utc": "2024-01-11T11:57Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2024-01-25T17:54Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2024-02-09T22:59Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2024-02-24T12:30Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2024-03-10T09:00Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2024-03-25T07:00Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2024-04-08T18:21Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2024-04-23T23:49Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2024-05-08T03:22Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2024-05-23T13:53Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2024-06-06T12:38Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2024-06-22T01:08Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2024-07-05T22:57Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2024-07-21T10:17Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2024-08-04T11:13Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2024-08-19T18:26Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2024-09-03T01:55Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2024-09-18T02:34Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2024-10-02T18:49Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2024-10-17T11:26Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2024-11-01T12:47Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2024-11-15T21:28Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2024-12-01T06:21Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2024-12-15T09:02Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2024-12-30T22:27Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2025-01-13T22:27Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2025-01-29T12:36Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2025-02-12T13:53Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2025-02-28T00:45Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2025-03-14T06:55Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2025-03-29T10:58Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2025-04-13T00:22Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2025-04-27T19:31Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2025-05-12T16:56Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2025-05-27T03:02Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2025-06-11T07:44Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2025-06-25T10:31Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2025-07-10T20:37Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2025-07-24T19:11Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2025-08-09T07:55Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2025-08-23T06:06Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2025-09-07T18:09Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2025-09-21T19:54Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2025-10-07T03:47Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2025-10-21T12:25Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2025-11-05T13:19Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2025-11-20T06:47Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2025-12-04T23:14Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2025-12-20T01:43Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-01-03T10:03Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2026-01-18T19:52Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-02-01T22:09Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2026-02-17T12:01Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-03-03T11:38Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2026-03-19T01:23Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-04-02T02:12Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2026-04-17T11:52Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-05-01T17:23Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2026-05-16T20:01Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-05-31T08:45Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2026-06-15T02:54Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-06-29T23:56Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2026-07-14T09:43Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-07-29T14:36Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2026-08-12T17:37Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-08-28T04:18Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2026-09-11T03:27Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-09-26T16:49Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2026-10-10T15:50Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-10-26T04:12Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2026-11-09T07:02Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-11-24T14:53Z"
+  },
+  {
+   "phase": "new",
+   "utc": "2026-12-09T00:52Z"
+  },
+  {
+   "phase": "full",
+   "utc": "2026-12-24T01:28Z"
+  }
+ ]
+}

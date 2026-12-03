@@ -582,6 +582,15 @@ export const LEARN = {
         `
       },
       {
+        h: 'Panchanga: cinco miembros desde la salida del sol',
+        html: `
+          <p>El panchanga reúne <strong>vāra, tithi, nakṣatra, yoga y karaṇa</strong>. El <em>tithi</em> es el tiempo en que la Luna gana 12° de longitud sobre el Sol; hay 30, repartidos entre las quincenas śukla y kṛṣṇa. El <em>karaṇa</em> es medio tithi (6°). El <em>nakṣatra</em> recorre segmentos de 13°20′ de longitud nirayana de la Luna; el <em>yoga</em> divide en esos mismos segmentos la suma de las longitudes nirayana del Sol y la Luna.</p>
+          <p>El IMD cuenta el día <strong>desde la salida del sol</strong>. Los fines de tithi, nakṣatra, yoga y karaṇa son fenómenos geocéntricos: su horario UT no cambia con el lugar; lo local es la salida que determina qué elemento rige ese día. Si el fin de un tithi, nakṣatra o yoga no ocurre entre una salida y la siguiente —es decir, el fenómeno cubre todo ese día—, el IMD lo marca <em>ahoratra</em>. La app señala con el rótulo <em>kṣaya</em> un tithi que empieza después de una salida y termina antes de la siguiente: el criterio procede del IMD, pero el término es un rótulo de la app/autor y no fue verificado en la fuente local.</p>
+          <p>El cálculo es propio, con Meeus cap. 47 y una ayanāṃśa lineal <strong>aproximada y parametrizable</strong>. «Lahiri» se conserva como identificador técnico y rótulo de producto [S], no como un nombre confirmado por las páginas [F] del IMD; también se puede elegir longitud tropical. ΔT = TT − UT es configurable; 69 s es el valor de trabajo predeterminado elegido por el autor, sin atribuirle un intervalo de validez. Puede diferir en minutos de panchangs publicados. <strong>No se calculan meses adhika ni calendarios regionales.</strong></p>
+          <p class="hp-src">Fuentes: IMD, <i>Rashtriya Panchanga: Explanation</i> y <i>Names of Tithis, Nakshatras, Yogas, Karanas and Rasis</i> (copias locales consultadas); fórmulas de Meeus (1998), cap. 47, a partir de la transcripción abierta de astronomia (commenthol, MIT; copia local consultada), contrastada localmente con PyMeeus; libro no consultado directamente.</p>
+        `
+      },
+      {
         h: 'Budista: qué cambia y qué no',
         html: `
           <p>Los calendarios budistas del sudeste asiático <strong>derivan del indio</strong>: comparten tithi, nakṣatra y los parámetros del Sūryasiddhānta reducido; el calendario tibetano añade además elementos chinos. No aportan horas proporcionales: sus unidades son <strong>fijas</strong> (pada/bat de 6 min, nāḍī/nayi de 24 min, nalika de 60 min).</p>
@@ -647,6 +656,15 @@ export const LEARN = {
         html: `
           <p><strong>Choghadiya</strong> divides the day into 8 parts and the night into 8. This tab shows only that division, numbered, under the label <strong>recent popular tradition</strong>. The names and qualities assigned to each part by weekday come from panchang websites not verified in this review, so they are not shown.</p>
           <p class="hp-src">Source: source report, §2.2 (current popular use, with no classical text or academic study verified).</p>
+        `
+      },
+      {
+        h: 'Panchanga: five limbs from sunrise',
+        html: `
+          <p>The panchanga comprises <strong>vāra, tithi, nakṣatra, yoga and karaṇa</strong>. A <em>tithi</em> is the time during which the Moon gains 12° of longitude on the Sun; there are 30, divided between the śukla and kṛṣṇa fortnights. A <em>karaṇa</em> is half a tithi (6°). A <em>nakṣatra</em> traverses 13°20′ segments of the Moon’s nirayana longitude; a <em>yoga</em> divides the sum of the Sun’s and Moon’s nirayana longitudes into those same segments.</p>
+          <p>The IMD reckons the day <strong>from sunrise</strong>. The endings of tithi, nakṣatra, yoga and karaṇa are geocentric phenomena: their UT does not change with location; the local element is the sunrise that determines which one rules the day. If the end of a tithi, nakṣatra or yoga does not occur between one sunrise and the next —that is, the phenomenon spans that whole day—, the IMD marks it <em>ahoratra</em>. The app uses the label <em>kṣaya</em> for a tithi that begins after one sunrise and ends before the next: the criterion comes from the IMD, but the term is an app/author label and was not verified in the local source.</p>
+          <p>The independent calculation uses Meeus ch. 47 and an <strong>approximate, parameterised</strong> linear ayanāṃśa. «Lahiri» is retained as a technical identifier and product label [S], not as a name confirmed by the IMD pages marked [F]; tropical longitude can also be selected. ΔT = TT − UT is configurable; 69 s is the default working value chosen by the author, with no validity interval claimed. Results may differ by minutes from published panchangs. <strong>Adhika months and regional calendars are not calculated.</strong></p>
+          <p class="hp-src">Sources: IMD, <i>Rashtriya Panchanga: Explanation</i> and <i>Names of Tithis, Nakshatras, Yogas, Karanas and Rasis</i> (local copies consulted); formulae from Meeus (1998), ch. 47, using the open astronomia transcription (commenthol, MIT; local copy consulted), checked locally against PyMeeus; book not consulted directly.</p>
         `
       },
       {

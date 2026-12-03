@@ -134,8 +134,8 @@ describe('nanakshahi — ida y vuelta y duración de los años', () => {
 });
 
 describe('nanakshahi — integración en la pestaña Indias', () => {
-  test("secciones ['hindu', 'sikh', 'learn'] y subpestaña Sikh rotulada en es y en", () => {
-    assert.deepEqual(indian.sections, ['hindu', 'sikh', 'learn']);
+  test("secciones ['hindu', 'sikh', 'panchanga', 'learn'] y subpestaña Sikh rotulada en es y en", () => {
+    assert.deepEqual(indian.sections, ['hindu', 'sikh', 'panchanga', 'learn']);
     assert.equal(UI.es.sec.sikh, 'Sikh');
     assert.equal(UI.en.sec.sikh, 'Sikh');
     // `T` es exportación nombrada de indian.js; el objeto por defecto no la expone.

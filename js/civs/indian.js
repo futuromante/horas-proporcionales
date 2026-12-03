@@ -1,8 +1,8 @@
 /**
- * js/civs/indian.js — pestaña «Indias»: secciones Hindú, Sikh y Aprender.
+ * js/civs/indian.js — pestaña «Indias»: Hindú, Sikh, Panchanga y Aprender.
  * Hindú: reloj de 4 yamas de día + 4 de noche, octavos y largo del día en
- * unidades fijas. Sikh: fechas del Nanakshahi ORIGINAL (2003) de
- * js/core/nanakshahi.js, sin reloj propio.
+ * unidades fijas. Sikh: fechas del Nanakshahi ORIGINAL (2003). Panchanga:
+ * cinco miembros a la salida del sol con js/core/panchanga.js.
  * Contrato de js/civs/registry.js. Solo hechos de
  * docs/reportes/fuentes/INFORME-fuentes-calendarios.md (§2.1, §2.2, §2.3,
  * §2.4, §2.5, §4.1, §4.2, §4.3 y §8). La vuelta de 2014 al Bikrami va solo
@@ -16,6 +16,7 @@ import { addDays } from '../core/time.js';
 import { proportionalDial } from '../ui/dial.js';
 import { ymdOf, dayNightSegments, splitSegments } from './common.js';
 import { MONTHS, monthLengths, nanakshahiFromGregorian, gregorianFromNanakshahi } from '../core/nanakshahi.js';
+import { AYANAMSA, panchangaForDay, tithiAt } from '../core/panchanga.js';
 
 export const T = {
   es: {
@@ -39,6 +40,20 @@ export const T = {
     paharNote: 'Las fuentes discrepan: ¿cuatro partes proporcionales del día o de la noche, o tres horas fijas?',
     unit: 'Unidades: 1 ghaṭikā (nāḍī) = 24 min = 60 vināḍī; 1 muhūrta = 2 ghaṭikās = 48 min; 30 muhūrtas = 24 h.',
     dayOf: 'día de', muhurtas: 'muhūrtas',
+    panchanga: {
+      title: 'Panchanga de hoy (desde la salida del sol)',
+      warn: 'Cálculo propio con Meeus cap. 47 mediante transcripciones abiertas y ayanāṃśa aproximada: puede diferir en minutos de los panchang publicados (IMD/Drik); no se calculan meses adhika ni calendarios regionales.',
+      ayanamsa: 'Ayanāṃśa', lahiri: '«Lahiri» aprox. [S] (por defecto)', tropical: 'sin ayanāṃśa (tropical)',
+      sunrise: 'Salida del sol', vara: 'Vāra', tithi: 'Tithi', nakshatra: 'Nakṣatra', yoga: 'Yoga', karana: 'Karaṇa',
+      paksha: (p) => p === 'sukla' ? 'Śukla pakṣa' : 'Kṛṣṇa pakṣa',
+      member: 'Miembro', value: 'Valor', ends: 'Termina (hora local; con fecha si cambia de día)',
+      currentTithi: 'Tithi vigente ahora',
+      tableNote: 'La tabla corresponde al día hindú indicado y muestra lo que regía desde su salida del sol, no necesariamente lo vigente en este instante.',
+      convert: 'Convertir una fecha', dateLabel: 'Fecha gregoriana (día que comienza a su salida del sol)', invalid: 'Fecha no válida.',
+      noSun: 'No se pueden calcular las dos salidas del sol que delimitan este día hindú en esta latitud: no se puede asignar su panchanga.',
+      kshaya: (name) => `«Kṣaya» (rótulo de la app): ${name} empieza y termina entre esta salida del sol y la siguiente.`,
+      ahoratra: (member) => `Ahoratra: el ${member} de la salida cubre todo el día, hasta la siguiente salida del sol.`,
+    },
     sikh: {
       title: 'Hoy en el Nanakshahi original',
       dayOf: (n) => `${n.day} ${n.month} (${MONTHS[n.monthIndex].gurmukhi}) ${n.year}`,
@@ -50,7 +65,7 @@ export const T = {
       month: 'Mes', gurmukhi: 'Gurmukhi', start: 'Inicio gregoriano', length: 'Días',
       lengthNote: (y) => `Largos del año ${y}: cinco meses de 31 días y siete de 30; Phagun tiene 31 cuando el febrero de ese período es bisiesto (gregoriano).`,
       warn: 'Versión original (2003). En 2010 la SGPC modificó el calendario para alinear los meses con el Bikrami; la discusión sigue. Según la prensa, en 2014 se volvió de hecho al Bikrami (sin fuente primaria verificada).',
-      lunarNote: 'Las fiestas que siguen la luna (Parkash Gurpurab de Guru Nanak, Bandi Chhor Divas y Hola Mohalla) no se calculan acá: requieren el tithi, que esta app no calcula.',
+      lunarNote: 'Las fiestas que siguen la luna (Parkash Gurpurab de Guru Nanak, Bandi Chhor Divas y Hola Mohalla) no se calculan acá. La sección Panchanga calcula el tithi, pero no la datación de esas fiestas ni los meses regionales.',
       paharTitle: 'Pahar y Amrit Vela',
       paharNote: 'En el Guru Granth Sahib los «pahare» son cuatro himnos en Siri Rag que comparan las etapas de la vida con los cuatro pahar de la noche: una metáfora, no una división horaria calculada acá. La fuente dice que ocho pahar hacen un día y una noche y que un pahar equivale a tres horas (autoría no confirmada).',
       amrit: (t) => `Amrit Vela de hoy: ${t} (regla fija: tres horas antes del amanecer; no es una hora proporcional).`,
@@ -79,6 +94,20 @@ export const T = {
     paharNote: 'The sources disagree: four proportional parts of the day or night, or three fixed hours?',
     unit: 'Units: 1 ghaṭikā (nāḍī) = 24 min = 60 vināḍī; 1 muhūrta = 2 ghaṭikās = 48 min; 30 muhūrtas = 24 h.',
     dayOf: 'day of', muhurtas: 'muhūrtas',
+    panchanga: {
+      title: 'Today’s panchanga (from sunrise)',
+      warn: 'Independent calculation using Meeus ch. 47 through open transcriptions and approximate ayanāṃśa: it may differ by minutes from published panchangs (IMD/Drik); adhika months and regional calendars are not calculated.',
+      ayanamsa: 'Ayanāṃśa', lahiri: 'Approximate “Lahiri” [S] (default)', tropical: 'no ayanāṃśa (tropical)',
+      sunrise: 'Sunrise', vara: 'Vāra', tithi: 'Tithi', nakshatra: 'Nakṣatra', yoga: 'Yoga', karana: 'Karaṇa',
+      paksha: (p) => p === 'sukla' ? 'Śukla pakṣa' : 'Kṛṣṇa pakṣa',
+      member: 'Limb', value: 'Value', ends: 'Ends (local time; date included if the day changes)',
+      currentTithi: 'Tithi in effect now',
+      tableNote: 'The table belongs to the indicated Hindu day and shows what was in effect from its sunrise, not necessarily what is in effect at this instant.',
+      convert: 'Convert a date', dateLabel: 'Gregorian date (day beginning at its sunrise)', invalid: 'Invalid date.',
+      noSun: 'The two sunrises delimiting this Hindu day cannot both be calculated at this latitude: its panchanga cannot be assigned.',
+      kshaya: (name) => `“Kṣaya” (app label): ${name} begins and ends between this sunrise and the next.`,
+      ahoratra: (member) => `Ahoratra: the ${member} at sunrise spans the whole day, until the next sunrise.`,
+    },
     sikh: {
       title: 'Today in the original Nanakshahi',
       dayOf: (n) => `${n.day} ${n.month} (${MONTHS[n.monthIndex].gurmukhi}) ${n.year}`,
@@ -90,7 +119,7 @@ export const T = {
       month: 'Month', gurmukhi: 'Gurmukhi', start: 'Gregorian start', length: 'Days',
       lengthNote: (y) => `Lengths in year ${y}: five months of 31 days and seven of 30; Phagun has 31 when the February within that period is a leap year (Gregorian).`,
       warn: 'Original version (2003). In 2010 the SGPC modified the calendar to align the months with the Bikrami; the discussion continues. According to the press, in 2014 the Bikrami was in fact restored (no verified primary source).',
-      lunarNote: 'The festivals that follow the Moon (Guru Nanak’s Parkash Gurpurab, Bandi Chhor Divas and Hola Mohalla) are not computed here: they require the tithi, which this app does not calculate.',
+      lunarNote: 'The festivals that follow the Moon (Guru Nanak’s Parkash Gurpurab, Bandi Chhor Divas and Hola Mohalla) are not computed here. The Panchanga section computes the tithi, but not the dating of those festivals or regional months.',
       paharTitle: 'Pahar and Amrit Vela',
       paharNote: 'In the Guru Granth Sahib, the “pahare” are four hymns in Siri Rag that compare the stages of life with the four pahar of the night: a metaphor, not an hour division computed here. The source says eight pahar make a day and a night and that one pahar equals three hours (authorship unconfirmed).',
       amrit: (t) => `Today’s Amrit Vela: ${t} (fixed rule: three hours before dawn; not a proportional hour).`,
@@ -115,6 +144,16 @@ function rows(segments, ctx) {
 
 const isoOf = (ymd) => `${ymd.year}-${String(ymd.month).padStart(2, '0')}-${String(ymd.day).padStart(2, '0')}`;
 
+/**
+ * Día hindú vigente para un instante dado. Antes de la salida sigue rigiendo
+ * el día que comenzó ayer; en un caso polar se usa la fecha civil como fallback.
+ * Función pura: no consulta el reloj del sistema ni el almacenamiento.
+ */
+export function currentPanchangaDay(now, lat, lon, tz) {
+  const clock = hinduTime(now, lat, lon, tz);
+  return clock.polar ? ymdOf(now, tz) : clock.civilDate;
+}
+
 /** Parsea <input type="date">; null si está vacío o no es una fecha gregoriana válida. */
 function parseInput(value) {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value || '');
@@ -124,6 +163,99 @@ function parseInput(value) {
   const leap = year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0);
   const max = [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][month - 1];
   return day >= 1 && day <= max ? { year, month, day } : null;
+}
+
+function savedAyanamsa() {
+  try {
+    const value = localStorage.getItem('horasprop_ayanamsa');
+    if (value === 'lahiri' || value === 'tropical') return value;
+  } catch { /* almacenamiento no disponible: Lahiri aproximada */ }
+  return 'lahiri';
+}
+
+function saveAyanamsa(value) {
+  try { localStorage.setItem('horasprop_ayanamsa', value); } catch { /* sin persistencia */ }
+}
+
+const ayanamsaOptions = (choice) => ({ ayanamsa: choice === 'tropical' ? 0 : AYANAMSA.lahiriApprox });
+
+function formatPanchangaEnd(end, sunrise, ctx) {
+  if (!end) return '—';
+  const time = ctx.fmtTime(end);
+  const endDay = ymdOf(end, ctx.tz);
+  return isoOf(endDay) === isoOf(ymdOf(sunrise, ctx.tz)) ? time : `${isoOf(endDay)} · ${time}`;
+}
+
+function panchangaTable(p, L, ctx, day) {
+  const P = L.panchanga;
+  if (!p.sunrise || !p.nextSunrise || !p.tithi || !p.nakshatra || !p.yoga || !p.karana) {
+    return `<p class="hp-note">${P.noSun}</p>`;
+  }
+  const row = (label, value, end) => `<tr><th scope="row">${label}</th><td>${value}</td><td>${formatPanchangaEnd(end, p.sunrise, ctx)}</td></tr>`;
+  return `<p class="hp-sub">${P.sunrise}: ${day ? `${isoOf(day)} · ` : ''}${ctx.fmtTime(p.sunrise)} · ${P.vara}: ${L.days[p.vara]}</p>
+    <table class="hp-table"><thead><tr><th>${P.member}</th><th>${P.value}</th><th>${P.ends}</th></tr></thead><tbody>
+      ${row(P.tithi, `${p.tithi.name} (${p.tithi.index}) · ${P.paksha(p.tithi.paksha)}`, p.ends.tithi)}
+      ${row(P.nakshatra, `${p.nakshatra.name} (${p.nakshatra.index})`, p.ends.nakshatra)}
+      ${row(P.yoga, `${p.yoga.name} (${p.yoga.index})`, p.ends.yoga)}
+      ${row(P.karana, `${p.karana.name} (${p.karana.index})`, p.ends.karana)}
+    </tbody></table>
+    ${p.kshaya ? `<p class="hp-note">${P.kshaya(p.kshayaTithi.name)}</p>` : ''}
+    ${p.ahoratra ? `<p class="hp-note">${P.ahoratra('tithi')}</p>` : ''}
+    ${p.ahoratraNakshatra ? `<p class="hp-note">${P.ahoratra('nakṣatra')}</p>` : ''}
+    ${p.ahoratraYoga ? `<p class="hp-note">${P.ahoratra('yoga')}</p>` : ''}`;
+}
+
+/** Panchanga geocéntrico a la salida local, con ayanāṃśa elegida en este dispositivo. */
+function renderPanchanga(el, ctx, choice = savedAyanamsa(), dateValue = null) {
+  const L = T[ctx.lang] || T.en;
+  const P = L.panchanga;
+  const selected = choice === 'tropical' ? 'tropical' : 'lahiri';
+  const opts = ayanamsaOptions(selected);
+  const now = new Date();
+  const today = currentPanchangaDay(now, ctx.lat, ctx.lon, ctx.tz);
+  const current = panchangaForDay(today, ctx.lat, ctx.lon, ctx.offsetFor(today), opts);
+  const currentTithi = tithiAt(now, opts);
+  const initialDate = dateValue ?? isoOf(today);
+
+  el.innerHTML = `<div class="hp-warn" role="note">${P.warn}</div>
+    <section class="hp-card"><h2>${P.title}</h2>
+      <label class="hp-field" for="hp-ayanamsa">${P.ayanamsa}
+        <select id="hp-ayanamsa" data-ayanamsa>
+          <option value="lahiri"${selected === 'lahiri' ? ' selected' : ''}>${P.lahiri}</option>
+          <option value="tropical"${selected === 'tropical' ? ' selected' : ''}>${P.tropical}</option>
+        </select>
+      </label>
+      <p class="hp-now" data-current-tithi>${P.currentTithi}: ${currentTithi.name} (${currentTithi.index}) · ${P.paksha(currentTithi.paksha)}</p>
+      <p class="hp-note">${P.tableNote}</p>
+      <div data-today>${panchangaTable(current, L, ctx, today)}</div>
+    </section>
+    <section class="hp-card"><h2>${P.convert}</h2>
+      <label for="hp-panchanga-date">${P.dateLabel}</label>
+      <input type="date" id="hp-panchanga-date" data-in value="${initialDate}">
+      <div data-out aria-live="polite"></div>
+    </section>`;
+
+  const input = el.querySelector('[data-in]');
+  const output = el.querySelector('[data-out]');
+  el.querySelector('[data-ayanamsa]').addEventListener('change', (event) => {
+    const next = event.target.value === 'tropical' ? 'tropical' : 'lahiri';
+    saveAyanamsa(next);
+    renderPanchanga(el, ctx, next, input.value);
+  });
+  const convert = () => {
+    output.textContent = '';
+    const date = parseInput(input.value);
+    if (!date) { output.textContent = P.invalid; return; }
+    try {
+      const result = panchangaForDay(date, ctx.lat, ctx.lon, ctx.offsetFor(date), opts);
+      output.innerHTML = panchangaTable(result, L, ctx, date);
+    } catch {
+      output.textContent = P.noSun;
+    }
+  };
+  input.addEventListener('input', convert);
+  convert();
+  return undefined;
 }
 
 /**
@@ -183,9 +315,10 @@ function renderSikh(el, ctx) {
 
 export default {
   id: 'indian',
-  sections: ['hindu', 'sikh', 'learn'], // 'panchanga' queda para otra etapa
+  sections: ['hindu', 'sikh', 'panchanga', 'learn'],
   render(section, el, ctx) {
     if (section === 'sikh') return renderSikh(el, ctx);
+    if (section === 'panchanga') return renderPanchanga(el, ctx);
     if (section !== 'hindu') return undefined; // 'learn' lo dibuja js/ui/content-view.js con LEARN.indian
     const L = T[ctx.lang] || T.en;
     const dial = proportionalDial({ dayLabels: ['1', '2', '3', '4'], nightLabels: ['1', '2', '3', '4'], title: L.dialTitle });
