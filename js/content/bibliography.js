@@ -427,6 +427,31 @@ export const BIBLIOGRAPHY = [
     apa: 'Northern Illinois University, Center for Southeast Asian Studies. (s. f.). <i>Thai time system: Overview</i>. SEAsite. https://seasite.niu.edu/thai/ThaiTimeSystem/Overview.htm',
     civ: ['indian'],
   },
+
+  // ----------------------------------------------------------------------------
+  // INDIAS / SIKH — solo fuentes [F] de INFORME-fuentes-calendarios.md §2.4 y §8.
+  // La prensa sobre 2014 está marcada [S] en el informe: NO entra acá.
+  // ----------------------------------------------------------------------------
+  {
+    id: 'singh-2020-nanakshahi',
+    apa: 'Singh, A., Singh, A., Singh, A., Singh, H., & Singh, P. (2020). Building an open‑source Nanakshahi calendar: Identity and a spiritual and computational journey. <i>Sikh Research Journal, 5</i>(2). https://sikhresearchjournal.org/index.php/srj/article/download/104/71',
+    civ: ['indian'],
+  },
+  {
+    id: 'purewal-gurbani-nanakshahi',
+    apa: 'Purewal, P. S. (s. f.). <i>Gurbani and Nanakshahi calendar</i>. Purewal.biz. https://www.purewal.biz/Gurbani_and_Nanakshahi_Calendar.pdf',
+    civ: ['indian'],
+  },
+  {
+    id: 'sikh-missionary-society-reht-maryada',
+    apa: 'Sikh Missionary Society. (s. f.). <i>Sikh Reht Maryada, Section Two</i> [Reproducción del texto de la Sikh Reht Maryada]. https://www.sikhmissionarysociety.org/sms/smspublications/rehatmaryada/chapter2.html',
+    civ: ['indian'],
+  },
+  {
+    id: 'sikh-encyclopedia-pahare',
+    apa: 'The Sikh Encyclopedia. (s. f.). <i>Pahare</i>. https://www.thesikhencyclopedia.com/sri-guru-granth-sahib-and-guru-gobind-singhs-bani/pahafue/ (autoría no confirmada; parece derivar de una enciclopedia impresa que cita Sabaddarth Sri Guru Granth Sahib, 1964, y Sahib Singh)',
+    civ: ['indian'],
+  },
 ];
 
 // ============================================================================

@@ -588,6 +588,32 @@ export const LEARN = {
           <p>Hay un caso «inverso»: el <strong>reloj popular tailandés</strong> reparte el día en 6 horas, en cuatro tramos (<em>mong, bai, thum, ti</em>), con la justificación de que, cerca del ecuador, el sol sale y se pone casi a la misma hora todo el año: allí la medida fija alcanza. En Birmania la intercalación de referencia es la <strong>metónica (7 meses en 19 años)</strong> —en Tailandia, Laos y Camboya rigen otras reglas—, pero <strong>hoy no hay reglas canónicas fijas</strong>: la decide un comité de calendaristas.</p>
           <p class="hp-src">Fuentes: Gislén &amp; Eade 2019; Eade 2000; Northern Illinois University (SEAsite), «Thai time system: Overview».</p>
         `
+      },
+      {
+        h: 'Sikh: el Nanakshahi original (2003)',
+        html: `
+          <p>Pal Singh Purewal lo propuso en <strong>1992</strong>; la SGPC lo adoptó en <strong>1998</strong> y lo implementó en <strong>2003</strong>. La época es <strong>1469</strong>, el año del nacimiento de Guru Nanak. Es un calendario <strong>solar tropical</strong> (365,2422 días) de <strong>reglas fijas</strong>: los primeros cinco meses tienen 31 días y los últimos siete, 30; Phagun suma un día cuando el febrero de ese período es bisiesto en el calendario gregoriano.</p>
+          <p>Cada fecha nanakshahi corresponde a una <strong>fecha gregoriana fija</strong> (Chet empieza el 14 de marzo, Vaisakh el 14 de abril, Jeth el 15 de mayo, Harh el 15 de junio, y así sucesivamente). El año es el gregoriano menos 1468 desde el 14 de marzo, y menos 1469 antes de esa fecha: es una derivación del cálculo de esta app, validada con los oráculos de prueba, no una cita literal.</p>
+          <p>Casi todos los gurpurab tienen fecha fija. <strong>Excepciones</strong>: el Parkash Gurpurab de Guru Nanak, Bandi Chhor Divas (Divali) y Hola Mohalla siguen el calendario lunar antiguo; <strong>no se calculan en esta pestaña</strong> porque requieren el tithi.</p>
+          <p class="hp-src">Fuentes: Singh et al. 2020; Purewal (s. f.); informe de fuentes §2.4 y §4.3.</p>
+        `
+      },
+      {
+        h: 'Sikh: original, reforma de 2010 y 2014',
+        html: `
+          <p>El calendario <strong>Bikrami</strong> es el hindú lunisolar sidéreo (Sūrya-Siddhānta ≈ 365,2588 días; moderno ≈ 365,2564): se desplaza respecto de las estaciones unos <strong>1 día cada 70 años</strong>, frente a unos 1 día cada 3300 años del tropical Purewal.</p>
+          <p>En <strong>2010</strong> la SGPC modificó el calendario para alinear los inicios de mes con el Bikrami y fechó las fiestas de otro modo; Purewal y otros lo consideran un retorno al Bikrami. El artículo de 2020 describe «original (mool)» frente a «reformado». Esta pestaña usa explícitamente la <strong>versión original</strong>.</p>
+          <p><strong>Según la prensa, en 2014 se volvió de hecho al Bikrami (sin fuente primaria verificada).</strong> Esa afirmación proviene solo de fragmentos de prensa marcados como [S] en el informe: por eso no se incluyó en la bibliografía.</p>
+          <p class="hp-src">Fuente: Singh et al. 2020; informe de fuentes §2.4 (lo de 2014 está marcado [S], sin fuente primaria verificada).</p>
+        `
+      },
+      {
+        h: 'Sikh: pahar y Amrit Vela',
+        html: `
+          <p>El Sikh <strong>no tiene un sistema horario propio</strong>: hereda las unidades hindúes. En el Guru Granth Sahib, los <em>pahare</em> son cuatro himnos en Siri Rag (dos de Guru Nanak, uno de Guru Ram Das y uno de Guru Arjan) que comparan las etapas de la vida con los <strong>cuatro pahar de la noche</strong>: una metáfora. La fuente afirma que «ocho pahar hacen un día y una noche; un pahar equivale a tres horas» (autoría no confirmada). Purewal señala que el Guru Granth Sahib menciona <em>pehar, muhurat, ghati, pal</em> como unidades del día. El carácter proporcional de los pahar en el Sikh es <strong>incierto</strong>: la fuente los trata como tres horas nominales.</p>
+          <p>La Sikh Reht Maryada manda despertarse en las horas ambrosiales, el <strong>Amrit Vela</strong>: «<strong>tres horas antes del amanecer</strong>». Es una <strong>regla fija</strong>, no una fracción proporcional del día. La fuente no precisa qué criterio define el amanecer: esta app muestra la salida del sol visible que ya calcula el módulo hindú (cenit 90,833°) menos tres horas, <strong>por convención de la app</strong>, no como dato de la fuente.</p>
+          <p class="hp-src">Fuentes: The Sikh Encyclopedia, «Pahare» (autoría no confirmada); Sikh Missionary Society, «Sikh Reht Maryada, Section Two»; Purewal (s. f.); informe de fuentes §2.4 y §4.3.</p>
+        `
       }
     ],
     en: [
@@ -629,6 +655,32 @@ export const LEARN = {
           <p>The Buddhist calendars of Southeast Asia <strong>derive from the Indian one</strong>: they share the tithi, the nakṣatra and the parameters of the reduced Sūryasiddhānta; the Tibetan calendar adds Chinese elements as well. They contribute no proportional hours: their units are <strong>fixed</strong> (pada/bat of 6 min, nāḍī/nayi of 24 min, nalika of 60 min).</p>
           <p>There is an «inverse» case: the <strong>popular Thai clock</strong> divides the day into 6 hours, in four stretches (<em>mong, bai, thum, ti</em>), on the grounds that near the equator the sun rises and sets at nearly the same time all year: there, fixed hours suffice. In Burma the reference intercalation is the <strong>Metonic cycle (7 months in 19 years)</strong> —Thailand, Laos and Cambodia follow different rules—, but <strong>there are no fixed canonical rules today</strong>: a committee of calendar makers decides.</p>
           <p class="hp-src">Sources: Gislén &amp; Eade 2019; Eade 2000; Northern Illinois University (SEAsite), «Thai time system: Overview».</p>
+        `
+      },
+      {
+        h: 'Sikh: the original Nanakshahi (2003)',
+        html: `
+          <p>Pal Singh Purewal proposed it in <strong>1992</strong>; the SGPC adopted it in <strong>1998</strong> and implemented it in <strong>2003</strong>. Its epoch is <strong>1469</strong>, the year of Guru Nanak's birth. It is a <strong>solar tropical</strong> calendar (365.2422 days) with <strong>fixed rules</strong>: the first five months have 31 days and the last seven have 30; Phagun gains a day when the February within that period is a leap year in the Gregorian calendar.</p>
+          <p>Every Nanakshahi date corresponds to a <strong>fixed Gregorian date</strong> (Chet begins on 14 March, Vaisakh on 14 April, Jeth on 15 May, Harh on 15 June, and so on). The year is the Gregorian year minus 1468 from 14 March onward, and minus 1469 before that date: this is a derivation of this app's calculation, checked against the test oracles, not a literal quotation.</p>
+          <p>Almost all gurpurabs have fixed dates. <strong>Exceptions</strong>: Guru Nanak's Parkash Gurpurab, Bandi Chhor Divas (Divali) and Hola Mohalla follow the older lunar calendar; <strong>they are not computed in this tab</strong> because they require the tithi.</p>
+          <p class="hp-src">Sources: Singh et al. 2020; Purewal (n.d.); source report §2.4 and §4.3.</p>
+        `
+      },
+      {
+        h: 'Sikh: original, the 2010 reform and 2014',
+        html: `
+          <p>The <strong>Bikrami</strong> calendar is the Hindu sidereal lunisolar one (Sūrya-Siddhānta ≈ 365.2588 days; modern ≈ 365.2564): it drifts against the seasons by about <strong>1 day every 70 years</strong>, versus about 1 day every 3300 years for Purewal's tropical year.</p>
+          <p>In <strong>2010</strong> the SGPC modified the calendar to align the start of the months with the Bikrami and dated the festivals differently; Purewal and others regard it as a return to the Bikrami. The 2020 paper describes the «original (mool)» versus the «reformed» version. This tab uses the <strong>original version</strong> explicitly.</p>
+          <p><strong>According to the press, in 2014 the Bikrami was in fact restored (no verified primary source).</strong> That claim comes only from press fragments marked [S] in the report, so it was not added to the bibliography.</p>
+          <p class="hp-src">Source: Singh et al. 2020; source report §2.4 (the 2014 item is marked [S], without a verified primary source).</p>
+        `
+      },
+      {
+        h: 'Sikh: pahar and Amrit Vela',
+        html: `
+          <p>The Sikh tradition <strong>has no timekeeping system of its own</strong>: it inherits Hindu units. In the Guru Granth Sahib, the <em>pahare</em> are four hymns in Siri Rag (two by Guru Nanak, one by Guru Ram Das and one by Guru Arjan) that compare the stages of life with the <strong>four pahar of the night</strong>: a metaphor. The source states that «eight pahar make a day and a night; one pahar equals three hours» (authorship unconfirmed). Purewal notes that the Guru Granth Sahib mentions <em>pehar, muhurat, ghati, pal</em> as units of the day. Whether Sikh pahar were proportional is <strong>uncertain</strong>: the source treats them as nominal three-hour periods.</p>
+          <p>The Sikh Reht Maryada prescribes rising in the ambrosial hours, the <strong>Amrit Vela</strong>: «<strong>three hours before dawn</strong>». This is a <strong>fixed rule</strong>, not a proportional fraction of the day. The source does not specify what criterion defines dawn: this app shows the visible sunrise already computed by the Hindu module (zenith 90.833°) minus three hours, <strong>as an app convention</strong>, not as a datum from the source.</p>
+          <p class="hp-src">Sources: The Sikh Encyclopedia, «Pahare» (authorship unconfirmed); Sikh Missionary Society, «Sikh Reht Maryada, Section Two»; Purewal (n.d.); source report §2.4 and §4.3.</p>
         `
       }
     ]

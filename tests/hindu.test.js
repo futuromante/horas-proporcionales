@@ -190,10 +190,10 @@ describe('hindu — caso polar', () => {
 });
 
 describe('hindu — paridad i18n de la pestaña Indias', () => {
-  test('LEARN.indian tiene las mismas 5 secciones en es y en', () => {
+  test('LEARN.indian tiene las mismas 8 secciones en es y en (5 Hindú/Budista + 3 Sikh)', () => {
     const es = LEARN.indian.es;
     const en = LEARN.indian.en;
-    assert.equal(es.length, 5);
+    assert.equal(es.length, 8);
     assert.equal(en.length, es.length);
     for (let i = 0; i < es.length; i++) {
       assert.ok(es[i].h && es[i].html);
