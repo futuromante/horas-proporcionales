@@ -10,8 +10,8 @@ export const UI = {
     appTitle: 'Horas proporcionales',
     appSubtitle: 'La hora a la medida de la luz',
     skip: 'Saltar al contenido',
-    nav: { welcome: 'Bienvenida', compare: 'Comparar', hebrew: 'Hebreo', roman: 'Romano', canonical: 'Griego y monástico', japanese: 'Japonés', islamic: 'Islámico', chinese: 'Chino', bibliography: 'Bibliografía', settings: 'Ajustes' },
-    sec: { clock: 'Reloj', learn: 'Aprender', museum: 'Museo', zmanim: 'Zmanim', shabbat: 'Shabat', calendar: 'Calendario', prayers: 'Oraciones', date: 'Fecha romana', offices: 'Horas canónicas' },
+    nav: { welcome: 'Bienvenida', compare: 'Comparar', hebrew: 'Hebreo', roman: 'Romano', canonical: 'Griego y monástico', japanese: 'Japonés', islamic: 'Islámico', chinese: 'Chino', maya: 'Maya', bibliography: 'Bibliografía', settings: 'Ajustes' },
+    sec: { clock: 'Reloj', learn: 'Aprender', museum: 'Museo', zmanim: 'Zmanim', shabbat: 'Shabat', calendar: 'Calendario', prayers: 'Oraciones', date: 'Fecha romana', mayadate: 'Fechas', offices: 'Horas canónicas' },
     lang: 'Idioma', theme: 'Tema', themeAuto: 'Automático', themeLight: 'Claro', themeDark: 'Oscuro',
     loc: {
       title: 'Ubicación', gps: 'Usar mi ubicación (GPS)', search: 'Buscar ciudad', searchPh: 'Escribí una ciudad…',
@@ -41,8 +41,8 @@ export const UI = {
     appTitle: 'Proportional Hours',
     appSubtitle: 'Time measured by daylight',
     skip: 'Skip to content',
-    nav: { welcome: 'Welcome', compare: 'Compare', hebrew: 'Hebrew', roman: 'Roman', canonical: 'Greek & monastic', japanese: 'Japanese', islamic: 'Islamic', chinese: 'Chinese', bibliography: 'Bibliography', settings: 'Settings' },
-    sec: { clock: 'Clock', learn: 'Learn', museum: 'Museum', zmanim: 'Zmanim', shabbat: 'Shabbat', calendar: 'Calendar', prayers: 'Prayers', date: 'Roman date', offices: 'Canonical hours' },
+    nav: { welcome: 'Welcome', compare: 'Compare', hebrew: 'Hebrew', roman: 'Roman', canonical: 'Greek & monastic', japanese: 'Japanese', islamic: 'Islamic', chinese: 'Chinese', maya: 'Maya', bibliography: 'Bibliography', settings: 'Settings' },
+    sec: { clock: 'Clock', learn: 'Learn', museum: 'Museum', zmanim: 'Zmanim', shabbat: 'Shabbat', calendar: 'Calendar', prayers: 'Prayers', date: 'Roman date', mayadate: 'Dates', offices: 'Canonical hours' },
     lang: 'Language', theme: 'Theme', themeAuto: 'Automatic', themeLight: 'Light', themeDark: 'Dark',
     loc: {
       title: 'Location', gps: 'Use my location (GPS)', search: 'Search city', searchPh: 'Type a city…',
@@ -72,8 +72,8 @@ export const UI = {
     appTitle: 'שעות זמניות',
     appSubtitle: 'הזמן לפי מידת האור',
     skip: 'דלג לתוכן',
-    nav: { welcome: 'פתיחה', compare: 'השוואה', hebrew: 'עברי', roman: 'רומי', canonical: 'יווני ונזירי', japanese: 'יפני', islamic: 'אסלאמי', chinese: 'סיני', bibliography: 'ביבליוגרפיה', settings: 'הגדרות' },
-    sec: { clock: 'שעון', learn: 'לימוד', museum: 'מוזיאון', zmanim: 'זמנים', shabbat: 'שבת', calendar: 'לוח שנה', prayers: 'תפילות', date: 'תאריך רומי', offices: 'שעות התפילה' },
+    nav: { welcome: 'פתיחה', compare: 'השוואה', hebrew: 'עברי', roman: 'רומי', canonical: 'יווני ונזירי', japanese: 'יפני', islamic: 'אסלאמי', chinese: 'סיני', maya: 'מאיה', bibliography: 'ביבליוגרפיה', settings: 'הגדרות' },
+    sec: { clock: 'שעון', learn: 'לימוד', museum: 'מוזיאון', zmanim: 'זמנים', shabbat: 'שבת', calendar: 'לוח שנה', prayers: 'תפילות', date: 'תאריך רומי', mayadate: 'תאריכים', offices: 'שעות התפילה' },
     lang: 'שפה', theme: 'ערכת צבע', themeAuto: 'אוטומטי', themeLight: 'בהיר', themeDark: 'כהה',
     loc: {
       title: 'מיקום', gps: 'השתמש במיקום שלי (GPS)', search: 'חיפוש עיר', searchPh: 'הקלד עיר…',

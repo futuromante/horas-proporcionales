@@ -476,5 +476,75 @@ export const LEARN = {
         `
       }
     ]
+  },
+  maya: {
+    es: [
+      {
+        h: "Tzolk'in, Haab y Cuenta Larga",
+        html: `
+          <p>El <strong>Tzolk'in</strong> combina 13 numerales con 20 nombres (Imix, Ik', …, Ajaw) y dura <strong>260 días</strong>. El <strong>Haab</strong> tiene 18 meses de 20 días más <strong>Wayeb'</strong>, cinco días sin nombre: <strong>365 días</strong>. La <strong>Rueda Calendárica</strong> une ambos ciclos y se repite cada <strong>18.980 días</strong> (52 años).</p>
+          <p>La <strong>Cuenta Larga</strong> cuenta días desde una fecha base con unidades vigesimales: b'ak'tun = 144.000, k'atun = 7.200, tun = 360, winal = 20 y k'in = 1. <strong>Comprobación del cálculo de esta app</strong> (no una cita): con la correlación GMT (584283), el 21 de diciembre de 2012 da 13.0.0.0.0.</p>
+          <p class="hp-src">Fuentes de los ciclos y la correlación: Britannica, «Maya calendar»; Kennett et al. 2013.</p>
+        `
+      },
+      {
+        h: 'La correlación y el radiocarbono',
+        html: `
+          <p>Para convertir fechas hace falta una <strong>constante de correlación</strong>: el número de día juliano de la base 4 Ajaw 8 Kumk'u. La correlación <strong>GMT</strong> (Goodman–Martínez–Thompson) vale 584283; la de <strong>Thompson</strong>, 584285 (dos días después, por un argumento sobre los portadores del año de Landa). Martin &amp; Skidmore proponen 584286 a partir de un eclipse del 790 d. C. (9.17.19.13.16, 5 Kib 14 Ch'en); las más usadas son 584285 y 584283. <strong>El año y las páginas de Martin &amp; Skidmore están a confirmar.</strong></p>
+          <p>Las dataciones AMS sobre un dintel de Tikal, tallado entre 658 y 696 d. C., <strong>apoyan fuertemente</strong> la correlación GMT, es decir la familia 584283/584285, pero <strong>no distinguen entre ambas</strong>: la precisión es de décadas, no de días.</p>
+          <p class="hp-src">Fuentes: Martin &amp; Skidmore 2012 (año y páginas a confirmar); Kennett et al. 2013.</p>
+        `
+      },
+      {
+        h: 'Sin horas documentadas',
+        html: `
+          <p>En las fuentes consultadas <strong>no hay evidencia</strong> de una división maya del día en horas, proporcionales o no. Lo afirmable es que el día se ubicaba por la <strong>posición del sol</strong>; lo que circula como «horas mayas» no tiene fuente primaria en esta revisión.</p>
+          <p>En yucateco actual, <em>k'iin</em> significa «sol», «día» y «tiempo»; no hay una palabra específica para «tiempo»: <em>k'iin</em> y <em>oora</em> (préstamo del español <em>hora</em>) expresan el concepto. Los hablantes señalan la posición del sol: el mediodía es «arriba» y las 10 de la mañana, unos 45° al este; el alba y el ocaso se señalan al este y al oeste.</p>
+          <p class="hp-src">Fuente: Le Guen &amp; Pool Balam 2012.</p>
+        `
+      },
+      {
+        h: 'Qué muestra esta pestaña y qué queda incierto',
+        html: `
+          <p>Las conversiones se derivan de la base 4 Ajaw 8 Kumk'u. El cálculo de la app da 13.0.0.0.0 para el 21/12/2012 con GMT (584283): es una comprobación de la implementación, no una cita. La app toma el <strong>día civil a medianoche</strong>, por convención: las fuentes consultadas no precisan cuándo empezaba el día maya.</p>
+          <p>Queda <strong>incierto</strong>: cualquier división del día en el período clásico; las variantes de portador del año (Mayapán) y el Tzolk'in de los Altos mayas, que sigue otro recuento (Martin &amp; Skidmore 2012). No hay fuente abierta revisada sobre Venus, el Códice de Dresde ni eclipses, así que acá no se afirma nada al respecto.</p>
+          <p class="hp-src">Fuentes: informe de fuentes, §3.1 y §4.4; Martin &amp; Skidmore 2012.</p>
+        `
+      }
+    ],
+    en: [
+      {
+        h: "Tzolk'in, Haab and Long Count",
+        html: `
+          <p>The <strong>Tzolk'in</strong> combines 13 numbers with 20 names (Imix, Ik', …, Ajaw) and lasts <strong>260 days</strong>. The <strong>Haab</strong> has 18 months of 20 days plus <strong>Wayeb'</strong>, five nameless days: <strong>365 days</strong>. The <strong>Calendar Round</strong> joins both cycles and repeats every <strong>18,980 days</strong> (52 years).</p>
+          <p>The <strong>Long Count</strong> counts days from a base date in vigesimal units: b'ak'tun = 144,000, k'atun = 7,200, tun = 360, winal = 20 and k'in = 1. <strong>Check of this app's calculation</strong> (not a citation): with the GMT correlation (584283), 21 December 2012 comes out as 13.0.0.0.0.</p>
+          <p class="hp-src">Sources for the cycles and the correlation: Britannica, «Maya calendar»; Kennett et al. 2013.</p>
+        `
+      },
+      {
+        h: 'The correlation and radiocarbon dating',
+        html: `
+          <p>Converting dates needs a <strong>correlation constant</strong>: the Julian day number of the base date 4 Ajaw 8 Kumk'u. The <strong>GMT</strong> correlation (Goodman–Martínez–Thompson) is 584283; Thompson's is 584285 (two days later, from an argument about Landa's year bearers). Martin &amp; Skidmore propose 584286 from an eclipse of 790 CE (9.17.19.13.16, 5 Kib 14 Ch'en); the two most used are 584285 and 584283. <strong>The year and page numbers of Martin &amp; Skidmore still need confirmation.</strong></p>
+          <p>AMS dates on a Tikal lintel, carved between 658 and 696 CE, <strong>strongly support</strong> the GMT correlation, that is the 584283/584285 family, but they <strong>do not distinguish between the two</strong>: their precision is decades, not days.</p>
+          <p class="hp-src">Sources: Martin &amp; Skidmore 2012 (year and pages to be confirmed); Kennett et al. 2013.</p>
+        `
+      },
+      {
+        h: 'No documented hours',
+        html: `
+          <p>The sources consulted show <strong>no evidence</strong> of a Maya division of the day into hours, proportional or otherwise. What can be stated is that the time of day was placed by the <strong>sun's position</strong>; whatever circulates as «Maya hours» has no primary source in this review.</p>
+          <p>In present-day Yucatec Maya, <em>k'iin</em> means «sun», «day» and «time»; there is no specific word for «time»: <em>k'iin</em> and <em>oora</em> (a loan from Spanish <em>hora</em>) express the concept. Speakers point to the position of the sun: noon is «above» and about 10 a.m. is 45° to the east; dawn and sunset are pointed to the east and west.</p>
+          <p class="hp-src">Source: Le Guen &amp; Pool Balam 2012.</p>
+        `
+      },
+      {
+        h: 'What this tab shows and what remains uncertain',
+        html: `
+          <p>The conversions are derived from the base 4 Ajaw 8 Kumk'u. This app's calculation gives 13.0.0.0.0 for 21 December 2012 with GMT (584283): that is a check of the implementation, not a citation. The app uses the <strong>civil day at midnight</strong>, by convention: the sources consulted do not specify when the Maya day began.</p>
+          <p>What remains <strong>uncertain</strong>: any division of the day in the Classic period; year-bearer variants (Mayapán) and the Tzolk'in of the modern Highland Maya, which follows a different count (Martin &amp; Skidmore 2012). No source reviewed here covers Venus, the Dresden Codex or eclipses, so nothing is claimed about them.</p>
+          <p class="hp-src">Sources: source report, §3.1 and §4.4; Martin &amp; Skidmore 2012.</p>
+        `
+      }
+    ]
   }
 };

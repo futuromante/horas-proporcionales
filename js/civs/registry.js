@@ -15,6 +15,7 @@ export const CIVS = [
   { id: 'japanese', color: '#b0313f', glyph: '午' },
   { id: 'islamic', color: '#1f7a5a', glyph: '☾' },
   { id: 'chinese', color: '#b8860b', glyph: '更' },
+  { id: 'maya', color: '#2f7d6d', glyph: '◎' },
 ];
 const cache = new Map();
 export async function loadCiv(id) {

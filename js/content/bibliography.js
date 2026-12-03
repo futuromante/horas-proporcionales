@@ -363,6 +363,30 @@ export const BIBLIOGRAPHY = [
     apa: 'Pliny the Elder. (n.d.). <i>Naturalis historia</i>, Book VII. In <i>The Latin Library</i>. Retrieved November 29, 2026, from https://www.thelatinlibrary.com/pliny.html',
     civ: ['roman'],
   },
+
+  // ============================================================================
+  // MAYA — solo fuentes [F] de INFORME-fuentes-calendarios.md §3.1, §4.4 y §8
+  // ============================================================================
+  {
+    id: 'britannica-maya-calendar',
+    apa: 'Britannica Editors. (n.d.). <i>Maya calendar</i>. In <i>Encyclopaedia Britannica</i>. Retrieved December 3, 2026, from https://www.britannica.com/topic/Maya-calendar',
+    civ: ['maya'],
+  },
+  {
+    id: 'kennett-2013-maya-correlation',
+    apa: 'Kennett, D. J., Hajdas, I., Culleton, B. J., Belmecheri, S., Martin, S., Neff, H., … Haug, G. H. (2013). Correlating the ancient Maya and modern European calendars with high‑precision AMS ¹⁴C dating. <i>Scientific Reports, 3</i>, Artículo 1597. https://doi.org/10.1038/srep01597',
+    civ: ['maya'],
+  },
+  {
+    id: 'martin-skidmore-2012',
+    apa: 'Martin, S., & Skidmore, J. (2012). Exploring the 584286 correlation between the Maya and European calendars. <i>The PARI Journal, 13</i>(2). https://www.mesoweb.com/pari/publications/journal/1302/Correlation.pdf (year and page numbers to be confirmed; volume/issue inferred from the URL).',
+    civ: ['maya'],
+  },
+  {
+    id: 'le-guen-pool-balam-2012',
+    apa: 'Le Guen, O., & Pool Balam, L. I. (2012). No metaphorical timeline in gesture and cognition among Yucatec Mayas. <i>Frontiers in Psychology, 3</i>, Article 271. https://doi.org/10.3389/fpsyg.2012.00271',
+    civ: ['maya'],
+  },
 ];
 
 // ============================================================================
@@ -381,6 +405,7 @@ export const BIB_UI = {
     filter_japanese: 'Japonés',
     filter_islamic: 'Islámico',
     filter_chinese: 'Chino',
+    filter_maya: 'Maya',
   },
   en: {
     title: 'Bibliography (APA 7th ed.)',
@@ -393,6 +418,7 @@ export const BIB_UI = {
     filter_japanese: 'Japanese',
     filter_islamic: 'Islamic',
     filter_chinese: 'Chinese',
+    filter_maya: 'Maya',
   },
   he: {
     title: 'ביבליוגרפיה (APA 7)',
@@ -405,5 +431,6 @@ export const BIB_UI = {
     filter_japanese: 'יפני',
     filter_islamic: 'אסלאמי',
     filter_chinese: 'סיני',
+    filter_maya: 'מאיה',
   },
 };
