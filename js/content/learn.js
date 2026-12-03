@@ -1,0 +1,480 @@
+/**
+ * js/content/learn.js — Contenido de la pestaña Aprender por civilización.
+ * Formato: { <civ>: { es: [{h, html}], en: [...] } }
+ * Civilizaciones: roman, canonical, japanese, islamic, chinese (hebrew NO: tiene pestaña heredada).
+ * 4–6 secciones por civilización, con fuentes al final de cada sección (<p class="hp-src">).
+ * Solo hechos de docs/FUENTES-VERIFICADAS.md.
+ */
+
+export const LEARN = {
+  roman: {
+    es: [
+      {
+        h: 'Las horae del día natural',
+        html: `
+          <p>El día natural romano iba de la <strong>salida a la puesta del sol</strong> y se dividía en 12 <em>horae</em> (horas temporales): <em>hora prima, secunda, tertia, quarta, quinta, sexta, septima, octava, nona, decima, undecima, duodecima</em>. Para distinguir día de noche se usaban las expresiones <em>prima diei hora</em> y <em>prima noctis hora</em> (Plinio; Censorino, <i>De die natali</i>).</p>
+          <p>El <strong>día civil</strong> (<em>dies civilis</strong>) corría de medianoche a medianoche, como hoy.</p>
+          <p class="hp-src">Fuentes: Wikipedia, «Roman timekeeping» (Aldrete 2004; Censorino)</p>
+        `
+      },
+      {
+        h: 'Las vigiliae: cuatro guardias de la noche',
+        html: `
+          <p>La noche (puesta a salida) se dividía en cuatro <em>vigiliae</em> (guardias militares), cada una de tres <strong>horas nocturnas</strong>: <em>vigilia prima, secunda, tertia, quarta</em>. Así, la noche también tenía 12 horas, pero de distinta duración que las diurnas salvo en los equinoccios.</p>
+          <p class="hp-src">Fuentes: Wikipedia, «Roman timekeeping» (diagrama «horae y vigiliae»)</p>
+        `
+      },
+      {
+        h: 'Relojes de sol: del botín samnita al primer reloj para Roma',
+        html: `
+          <p>Según Plinio, el primer reloj de sol llegó a Roma como botín de la guerra samnita hacia el <strong>293 a. C.</strong> El primer reloj de sol <strong>hecho para la latitud de Roma</strong> data del <strong>164 a. C.</strong> (Censorino). Los hemiciclos (relojes de sol cóncavos) fueron muy comunes: Gibbs catalogó 75, 8 de Pompeya.</p>
+          <p class="hp-src">Fuentes: Wikipedia, «Roman timekeeping» (Plinio, Aldrete 2004, Censorino); Mills (2000) <i>Bulletin of the British Sundial Society</i></p>
+        `
+      },
+      {
+        h: 'Calendario juliano: Kalendae, Nonae, Idus y cuenta inclusiva',
+        html: `
+          <p>El calendario romano usaba tres hitos fijos por mes:</p>
+          <ul>
+            <li><strong>Kalendae</strong> = día 1.</li>
+            <li><strong>Nonae</strong> = día 5 (día 7 en marzo, mayo, julio, octubre).</li>
+            <li><strong>Idus</strong> = día 13 (día 15 en esos cuatro meses).</li>
+          </ul>
+          <p>Los demás días se cuentan <strong>hacia atrás, en forma inclusiva</strong>, hasta la siguiente fecha fija: <em>ante diem III Nonas</em> (3 días antes de las Nonas, contando ambos extremos), <em>pridie Idus</em> (víspera de los Idus).</p>
+          <p><strong>Ejemplo</strong>: 14 de marzo = <em>pridie Idus Martias</em>; 15 de marzo = <em>Idibus Martiis</em>.</p>
+          <p>El año bisiesto insertaba un día doble: <em>bis sextum</em> (el sexto día antes de las Kalendas de marzo, contado dos veces).</p>
+          <p class="hp-src">Fuentes: Wikipedia, «Roman calendar»</p>
+        `
+      },
+      {
+        h: 'Legado: siesta, noon y las horas canónicas',
+        html: `
+          <p><strong>Siesta</strong> viene de <em>sexta hora</em> (la sexta hora del día, ~mediodía solar). Las horas canónicas <em>prima, tercia, sexta, nona</em> toman su nombre del reloj romano. El inglés <strong>noon</strong> viene de <em>nona</em> (la oración de la novena hora, ~15 h solar, se corrió al mediodía civil; cambio completo hacia 1300).</p>
+          <p class="hp-src">Fuentes: Wikipedia, «Roman timekeeping»</p>
+        `
+      }
+    ],
+    en: [
+      {
+        h: 'The horae of the natural day',
+        html: `
+          <p>The Roman natural day ran from <strong>sunrise to sunset</strong> and was divided into 12 <em>horae</em> (temporal hours): <em>hora prima, secunda, tertia, quarta, quinta, sexta, septima, octava, nona, decima, undecima, duodecima</em>. To distinguish day from night the phrases <em>prima diei hora</em> and <em>prima noctis hora</em> were used (Pliny; Censorinus, <i>De die natali</i>).</p>
+          <p>The <strong>civil day</strong> (<em>dies civilis</strong>) ran midnight to midnight, as today.</p>
+          <p class="hp-src">Sources: Wikipedia, «Roman timekeeping» (Aldrete 2004; Censorinus)</p>
+        `
+      },
+      {
+        h: 'The vigiliae: four night watches',
+        html: `
+          <p>The night (sunset to sunrise) was divided into four <em>vigiliae</em> (military watches), each of three <strong>night hours</strong>: <em>vigilia prima, secunda, tertia, quarta</em>. Thus the night also had 12 hours, but of different length than the daytime ones except at the equinoxes.</p>
+          <p class="hp-src">Sources: Wikipedia, «Roman timekeeping» (diagram «horae and vigiliae»)</p>
+        `
+      },
+      {
+        h: 'Sundials: from Samnite spoils to the first dial for Rome',
+        html: `
+          <p>According to Pliny, the first sundial arrived in Rome as spoils of the Samnite war c. <strong>293 BCE</strong>. The first sundial <strong>made for Rome's latitude</strong> dates to <strong>164 BCE</strong> (Censorinus). Hemispherical sundials (hemicyclia) were common: Gibbs catalogued 75, 8 from Pompeii.</p>
+          <p class="hp-src">Sources: Wikipedia, «Roman timekeeping» (Pliny, Aldrete 2004, Censorinus); Mills (2000) <i>Bulletin of the British Sundial Society</i></p>
+        `
+      },
+      {
+        h: 'Julian calendar: Kalendae, Nonae, Idus and inclusive count',
+        html: `
+          <p>The Roman calendar used three fixed points per month:</p>
+          <ul>
+            <li><strong>Kalendae</strong> = day 1.</li>
+            <li><strong>Nonae</strong> = day 5 (day 7 in March, May, July, October).</li>
+            <li><strong>Idus</strong> = day 13 (day 15 in those four months).</li>
+          </ul>
+          <p>Other days are counted <strong>backwards, inclusively</strong>, to the next fixed point: <em>ante diem III Nonas</em> (3 days before the Nones, counting both ends), <em>pridie Idus</em> (eve of the Ides).</p>
+          <p><strong>Example</strong>: 14 March = <em>pridie Idus Martias</em>; 15 March = <em>Idibus Martiis</em>.</p>
+          <p>The leap year inserted a doubled day: <em>bis sextum</em> (the 6th day before the Kalends of March, counted twice).</p>
+          <p class="hp-src">Sources: Wikipedia, «Roman calendar»</p>
+        `
+      },
+      {
+        h: 'Legacy: siesta, noon, and the canonical hours',
+        html: `
+          <p><strong>Siesta</strong> comes from <em>sexta hora</em> (the 6th hour of the day, ~solar noon). The canonical hours <em>prima, tercia, sexta, nona</em> take their names from the Roman clock. English <strong>noon</strong> comes from <em>nona</em> (the 9th-hour prayer, ~3 pm solar, shifted to civil midday; complete shift by ~1300).</p>
+          <p class="hp-src">Sources: Wikipedia, «Roman timekeeping»</p>
+        `
+      }
+    ]
+  },
+
+  canonical: {
+    es: [
+      {
+        h: 'Horas kairikai vs. isēmerinai: Grecia y la astronomía helenística',
+        html: `
+          <p>Los griegos distinguían <em>hōrai kairikai</em> (horas estacionales/temporales: 12 partes desiguales del día o de la noche) de <em>hōrai isēmerinai</em> (horas equinocciales: 1/24 del día completo). <strong>Hiparco</strong> sistematizó la distinción; <strong>Ptolomeo</strong> en el <i>Almagesto</i> II.9 usa horas equinocciales para cálculo astronómico y reconoce las temporales para uso civil. La <strong>Torre de los Vientos</strong> (Horologion de Andrónico de Cirro, Atenas, ~100–50 a. C.) tenía relojes de sol en sus ocho caras y un reloj de agua interno.</p>
+          <p class="hp-src">Fuentes: LSJ / Perseus (ὥρα); Ptolomeo, <i>Almagesto</i> II.9; Wikipedia «Equinoctial hours»</p>
+        `
+      },
+      {
+        h: 'La Regla de San Benito: siete oficios y la vigilia de medianoche',
+        html: `
+          <p>La Regla (s. VI) prescribe <strong>siete oficios diurnos</strong> («Siete veces al día te alabé», Sal 119[118]:164, cap. 16): <em>Laudes</em> (<em>matutinum</em>), <em>Prima</em>, <em>Tercia</em>, <em>Sexta</em>, <em>Nona</em>, <em>Vísperas</em>, <em>Completas</em>. Y un oficio nocturno: <strong>Vigilias / Maitines</strong> («A medianoche me levantaba a alabarte», Sal 119:62). Cap. 8: en invierno (1 nov.–Pascua) los monjes se levantan «a la octava hora de la noche».</p>
+          <p class="hp-src">Fuentes: Regla de San Benito caps. 8 y 16 (pressbooks.palni.org / ecatholic2000.com)</p>
+        `
+      },
+      {
+        h: 'Correspondencia aproximada que usa la app (convención, no dogma)',
+        html: `
+          <p>La app adopta una correspondencia <strong>aproximada</strong> entre horas temporales y oficios canónicos (las costumbres variaron según época, orden y región):</p>
+          <table>
+            <thead><tr><th>Oficio</th><th>Referencia en horas temporales (app)</th></tr></thead>
+            <tbody>
+              <tr><td>Laudes</td><td>Al alba (antes de la salida)</td></tr>
+              <tr><td>Prima</td><td>Comienzo de la 1.ª hora del día (salida del sol)</td></tr>
+              <tr><td>Tercia</td><td>Final de la 3.ª hora del día</td></tr>
+              <tr><td>Sexta</td><td>Final de la 6.ª hora (mediodía solar)</td></tr>
+              <tr><td>Nona</td><td>Final de la 9.ª hora del día</td></tr>
+              <tr><td>Vísperas</td><td>Final de la 11.ª hora (antes de la puesta)</td></tr>
+              <tr><td>Completas</td><td>Comienzo de la noche (final de la 1.ª hora nocturna)</td></tr>
+              <tr><td>Vigilias (invierno)</td><td>8.ª hora de la noche</td></tr>
+            </tbody>
+          </table>
+          <p><em>Aviso: esta tabla es una convención de la app; las prácticas reales variaron.</em></p>
+          <p class="hp-src">Fuentes: Regla de San Benito caps. 8, 16</p>
+        `
+      },
+      {
+        h: 'Horologion bizantino y reloj de Kirkdale',
+        html: `
+          <p>El <strong>Horologion bizantino</strong> (oficios de la Iglesia de Oriente) incluye: Hora Primera, Tercera, Sexta y Novena, Vísperas, Completas, Mesonýktikon (oficio de medianoche) y Orthros. Se mencionan solo los nombres; los horarios no están verificados en detalle.</p>
+          <p>El <strong>reloj de sol anglosajón de Kirkdale</strong> (St Gregory's Minster, North Yorkshire, 1055–1065): semicírculo dividido en ocho «tides»; inscripción en inglés antiguo «Þis is dæges solmerca æt ilcum tide» = «este es el marcador solar del día en cada hora» (o «para cada hora canónica»); autores: Hawarð y el sacerdote Brand. In situ.</p>
+          <p class="hp-src">Fuentes: Corpus of Anglo‑Saxon Stone Sculpture vol. 3; VCH Yorkshire North vol. 1.</p>
+        `
+      }
+    ],
+    en: [
+      {
+        h: 'Kairikai vs. isēmerinai hours: Greece and Hellenistic astronomy',
+        html: `
+          <p>Greeks distinguished <em>hōrai kairikai</em> (seasonal/temporal hours: 12 unequal parts of day or night) from <em>hōrai isēmerinai</em> (equinoctial hours: 1/24 of the full day). <strong>Hipparchus</strong> systematised the distinction; <strong>Ptolemy</strong> in the <i>Almagest</i> II.9 uses equinoctial hours for astronomical calculation and acknowledges temporal hours for civil use. The <strong>Tower of the Winds</strong> (Horologion of Andronicus of Cyrrhus, Athens, ~100–50 BCE) had sundials on its eight faces and an internal water clock.</p>
+          <p class="hp-src">Sources: LSJ / Perseus (ὥρα); Ptolemy, <i>Almagest</i> II.9; Wikipedia «Equinoctial hours»</p>
+        `
+      },
+      {
+        h: 'The Rule of St Benedict: seven offices and the midnight vigil',
+        html: `
+          <p>The Rule (6th c.) prescribes <strong>seven daytime offices</strong> («Seven times a day I praise you», Ps 119[118]:164, ch. 16): <em>Lauds</em> (<em>matutinum</em>), <em>Prime</em>, <em>Terce</em>, <em>Sext</em>, <em>None</em>, <em>Vespers</em>, <em>Compline</em>. And a night office: <strong>Vigils / Matins</strong> («At midnight I rise to praise you», Ps 119:62). Ch. 8: in winter (1 Nov–Easter) monks rise at the «eighth hour of the night».</p>
+          <p class="hp-src">Sources: Rule of St Benedict chs. 8 and 16 (pressbooks.palni.org / ecatholic2000.com)</p>
+        `
+      },
+      {
+        h: 'Approximate correspondence used by the app (convention, not dogma)',
+        html: `
+          <p>The app adopts an <strong>approximate</strong> correspondence between temporal hours and canonical offices (customs varied by period, order, and region):</p>
+          <table>
+            <thead><tr><th>Office</th><th>Reference in temporal hours (app)</th></tr></thead>
+            <tbody>
+              <tr><td>Lauds</td><td>At dawn (before sunrise)</td></tr>
+              <tr><td>Prime</td><td>Start of 1st hour of day (sunrise)</td></tr>
+              <tr><td>Terce</td><td>End of 3rd hour of day</td></tr>
+              <tr><td>Sext</td><td>End of 6th hour (solar noon)</td></tr>
+              <tr><td>None</td><td>End of 9th hour of day</td></tr>
+              <tr><td>Vespers</td><td>End of 11th hour (before sunset)</td></tr>
+              <tr><td>Compline</td><td>Start of night (end of 1st night hour)</td></tr>
+              <tr><td>Vigils (winter)</td><td>8th hour of the night</td></tr>
+            </tbody>
+          </table>
+          <p><em>Notice: this table is an app convention; actual practices varied.</em></p>
+          <p class="hp-src">Sources: Rule of St Benedict chs. 8, 16</p>
+        `
+      },
+      {
+        h: 'Byzantine Horologion and Kirkdale sundial',
+        html: `
+          <p>The <strong>Byzantine Horologion</strong> (offices of the Eastern Church) includes: First Hour, Third Hour, Sixth Hour, Ninth Hour, Vespers, Compline, Mesonyktikon (midnight office), and Orthros. Only names are listed; detailed schedules are not verified.</p>
+          <p>The <strong>Anglo‑Saxon Kirkdale sundial</strong> (St Gregory's Minster, North Yorkshire, 1055–1065): semicircle divided into eight «tides»; Old English inscription «Þis is dæges solmerca æt ilcum tide» = «this is the day's sun-mark at each tide» (or «for each canonical hour»); makers: Hawarð and priest Brand. In situ.</p>
+          <p class="hp-src">Sources: Corpus of Anglo‑Saxon Stone Sculpture vol. 3; VCH Yorkshire North vol. 1.</p>
+        `
+      }
+    ]
+  },
+
+  japanese: {
+    es: [
+      {
+        h: 'Futeijihō: seis toki de día y seis de noche',
+        html: `
+          <p>El sistema Edo (<em>futeijihō</em>, 不定時法) divide el día y la noche en <strong>seis <em>toki</em> (刻, «ittoki»)</strong> cada uno, desde el alba (<em>ake‑mutsu</em> 明六つ) y el crepúsculo (<em>kure‑mutsu</em> 暮六つ). Cada <em>toki</em> lleva el nombre de una <strong>rama del zodíaco chino</strong> (12 ramas: 子 rata a medianoche … 午 caballo a mediodía) y un <strong>número de campanadas contado hacia atrás desde 9</strong>:</p>
+          <table>
+            <thead><tr><th>Periodo</th><th>Rama (kanji)</th><th>Lectura</th><th>Animal</th><th>Campanadas</th></tr></thead>
+            <tbody>
+              <tr><td>Día 1</td><td>卯</td><td>u</td><td>conejo</td><td>6</td></tr>
+              <tr><td>Día 2</td><td>辰</td><td>tatsu</td><td>dragón</td><td>5</td></tr>
+              <tr><td>Día 3</td><td>巳</td><td>mi</td><td>serpiente</td><td>4</td></tr>
+              <tr><td>Día 4 (mediodía)</td><td>午</td><td>uma</td><td>caballo</td><td>9</td></tr>
+              <tr><td>Día 5</td><td>未</td><td>hitsuji</td><td>oveja</td><td>8</td></tr>
+              <tr><td>Día 6</td><td>申</td><td>saru</td><td>mono</td><td>7</td></tr>
+              <tr><td>Noche 1</td><td>酉</td><td>tori</td><td>gallo</td><td>6</td></tr>
+              <tr><td>Noche 2</td><td>戌</td><td>inu</td><td>perro</td><td>5</td></tr>
+              <tr><td>Noche 3</td><td>亥</td><td>i</td><td>jabalí</td><td>4</td></tr>
+              <tr><td>Noche 4 (medianoche)</td><td>子</td><td>ne</td><td>rata</td><td>9</td></tr>
+              <tr><td>Noche 5</td><td>丑</td><td>ushi</td><td>buey</td><td>8</td></tr>
+              <tr><td>Noche 6</td><td>寅</td><td>tora</td><td>tigre</td><td>7</td></tr>
+            </tbody>
+          </table>
+          <p>Por eso existen el «día 9» (mediodía) y la «noche 9» (medianoche).</p>
+          <p class="hp-src">Fuentes: Edgepedia «Japanese traditional time units»</p>
+        `
+      },
+      {
+        h: 'El límite NO es la salida del sol: Jōkyō, Kansei, Tenpō y NAOJ',
+        html: `
+          <p>El límite entre día y noche <strong>no es la salida/puesta visible del sol</strong>:</p>
+          <ul>
+            <li><strong>Calendario Jōkyō</strong> (1684–Hōreki): alba = 2,5 <em>koku</em> (36 min) antes de la salida; crepúsculo = 2,5 <em>koku</em> después de la puesta (1 día = 100 <em>koku</em>).</li>
+            <li><strong>Calendario Kansei</strong> (1798, Takahashi Yoshitoki), mantenido por el <strong>Tenpō</strong> (1844) hasta 1872: alba y crepúsculo cuando el centro del sol está <strong>7°21′40″ bajo el horizonte</strong> (valor calculado para Kioto en los equinoccios: sen h = −cos φ sen 9°).</li>
+            <li>El <strong>Observatorio Astronómico Nacional de Japón (NAOJ)</strong> y el <i>Rika Nenpyō</i> siguen publicando «夜明/日暮» con ese ángulo, algo más profundo que el <strong>crepúsculo civil</strong> (6°).</li>
+          </ul>
+          <p class="hp-src">Fuentes: NAOJ / <i>Rika Nenpyō</i>; Hoyanagi (1977) <i>Journal of Geography</i>; Edgepedia</p>
+        `
+      },
+      {
+        h: 'Cambio de largo cada 14–15 días (24 sekki) y cálculo diario en la app',
+        html: `
+          <p>En la práctica, el largo del <em>toki</em> se cambiaba cada <strong>14–15 días</strong> (los 24 <em>sekki</em> / 節気, términos solares), no a diario. <strong>La app calcula el valor diario</strong> (a partir de la posición real del sol cada día); esto es una convención computacional, no una práctica histórica.</p>
+          <p>El sistema terminó con la reforma Meiji: el <strong>3/12 de Meiji 5 pasó a ser el 1/1/1873</strong> (adopción de la hora fija).</p>
+          <p class="hp-src">Fuentes: Edgepedia</p>
+        `
+      },
+      {
+        h: 'Wadokei: doble foliot, placas móviles, reloj de pilar',
+        html: `
+          <p>Los <em>wadokei</em> (relojes mecánicos japoneses) adaptaron la maquinaria europea al sistema de horas temporales:</p>
+          <ul>
+            <li><strong>Doble foliot</strong> (foliot de día y de noche, con pesas móviles): se alternan solos al amanecer y al anochecer. Ejemplo más antiguo confirmado: Tsuda Sukezaemon, 1688 (Seiko Museum Ginza).</li>
+            <li><strong>Reloj de pilar (shaku‑dokei)</strong>: la pesa desciende a velocidad constante; placas horarias intercambiables se ajustan según la estación (Araki Yamatojo, era An'ei 1772–1780, Seiko Museum).</li>
+            <li><strong>Man‑nen Jimeisho</strong> (Tanaka Hisashige, 1851): solo varía el largo del <em>koku</em> según la estación; cuerda anual; esfera occidental, fases lunares, 24 <em>sekki</em> (National Museum of Nature and Science, Tokio).</li>
+          </ul>
+          <p class="hp-src">Fuentes: JCWA / Seiko Museum</p>
+        `
+      }
+    ],
+    en: [
+      {
+        h: 'Futeijihō: six toki of day and six of night',
+        html: `
+          <p>The Edo system (<em>futeijihō</em>, 不定時法) divides day and night into <strong>six <em>toki</em> (刻, «ittoki»)</strong> each, from dawn (<em>ake‑mutsu</em> 明六つ) and dusk (<em>kure‑mutsu</em> 暮六つ). Each <em>toki</em> bears the name of a <strong>Chinese zodiac branch</strong> (12 branches: 子 rat at midnight … 午 horse at noon) and a <strong>bell‑strike count descending from 9</strong>:</p>
+          <table>
+            <thead><tr><th>Period</th><th>Branch (kanji)</th><th>Reading</th><th>Animal</th><th>Strikes</th></tr></thead>
+            <tbody>
+              <tr><td>Day 1</td><td>卯</td><td>u</td><td>rabbit</td><td>6</td></tr>
+              <tr><td>Day 2</td><td>辰</td><td>tatsu</td><td>dragon</td><td>5</td></tr>
+              <tr><td>Day 3</td><td>巳</td><td>mi</td><td>snake</td><td>4</td></tr>
+              <tr><td>Day 4 (noon)</td><td>午</td><td>uma</td><td>horse</td><td>9</td></tr>
+              <tr><td>Day 5</td><td>未</td><td>hitsuji</td><td>sheep</td><td>8</td></tr>
+              <tr><td>Day 6</td><td>申</td><td>saru</td><td>monkey</td><td>7</td></tr>
+              <tr><td>Night 1</td><td>酉</td><td>tori</td><td>rooster</td><td>6</td></tr>
+              <tr><td>Night 2</td><td>戌</td><td>inu</td><td>dog</td><td>5</td></tr>
+              <tr><td>Night 3</td><td>亥</td><td>i</td><td>boar</td><td>4</td></tr>
+              <tr><td>Night 4 (midnight)</td><td>子</td><td>ne</td><td>rat</td><td>9</td></tr>
+              <tr><td>Night 5</td><td>丑</td><td>ushi</td><td>ox</td><td>8</td></tr>
+              <tr><td>Night 6</td><td>寅</td><td>tora</td><td>tiger</td><td>7</td></tr>
+            </tbody>
+          </table>
+          <p>Hence the «day 9» (noon) and «night 9» (midnight).</p>
+          <p class="hp-src">Sources: Edgepedia «Japanese traditional time units»</p>
+        `
+      },
+      {
+        h: 'The limit is NOT sunrise/sunset: Jōkyō, Kansei, Tenpō, and NAOJ',
+        html: `
+          <p>The boundary between day and night <strong>is not visible sunrise/sunset</strong>:</p>
+          <ul>
+            <li><strong>Jōkyō calendar</strong> (1684–Hōreki): dawn = 2.5 <em>koku</em> (36 min) before sunrise; dusk = 2.5 <em>koku</em> after sunset (1 day = 100 <em>koku</em>).</li>
+            <li><strong>Kansei calendar</strong> (1798, Takahashi Yoshitoki), kept by <strong>Tenpō</strong> (1844) until 1872: dawn and dusk when the sun's centre is <strong>7°21′40″ below the horizon</strong> (calculated for Kyoto at equinoxes: sin h = −cos φ sin 9°).</li>
+            <li>The <strong>National Astronomical Observatory of Japan (NAOJ)</strong> and the <i>Rika Nenpyō</i> still publish «夜明/日暮» with this angle, somewhat deeper than <strong>civil twilight</strong> (6°).</li>
+          </ul>
+          <p class="hp-src">Sources: NAOJ / <i>Rika Nenpyō</i>; Hoyanagi (1977) <i>Journal of Geography</i>; Edgepedia</p>
+        `
+      },
+      {
+        h: 'Length changed every 14–15 days (24 sekki); app computes daily',
+        html: `
+          <p>In practice, the <em>toki</em> length was changed every <strong>14–15 days</strong> (the 24 <em>sekki</em> / 節気, solar terms), not daily. <strong>The app computes the daily value</strong> (from the actual position of the sun each day); this is a computational convention, not historical practice.</p>
+          <p>The system ended with the Meiji reform: <strong>3/12 of Meiji 5 became 1 Jan 1873</strong> (adoption of fixed hours).</p>
+          <p class="hp-src">Sources: Edgepedia</p>
+        `
+      },
+      {
+        h: 'Wadokei: double foliot, movable plates, pillar clock',
+        html: `
+          <p><em>Wadokei</em> (Japanese mechanical clocks) adapted European machinery to temporal hours:</p>
+          <ul>
+            <li><strong>Double foliot</strong> (day and night foliot with movable weights): automatically switch at dawn and dusk. Oldest confirmed: Tsuda Sukezaemon, 1688 (Seiko Museum Ginza).</li>
+            <li><strong>Pillar clock (shaku‑dokei)</strong>: weight descends at constant speed; interchangeable hour plates adjusted by season (Araki Yamatojo, An'ei era 1772–1780, Seiko Museum).</li>
+            <li><strong>Man‑nen Jimeisho</strong> (Tanaka Hisashige, 1851): only the <em>koku</em> length varies by season; annual winding; Western dial, lunar phases, 24 <em>sekki</em> (National Museum of Nature and Science, Tokyo).</li>
+          </ul>
+          <p class="hp-src">Sources: JCWA / Seiko Museum</p>
+        `
+      }
+    ]
+  },
+
+  islamic: {
+    es: [
+      {
+        h: 'Horas desiguales (al‑sāʿāt al‑zamāniyya) y los astrolabios',
+        html: `
+          <p>El día (salida–puesta) y la noche se dividen cada uno en <strong>12 horas desiguales</strong> (<em>al‑sāʿāt al‑zamāniyya</em>). Los <strong>astrolabios</strong> las grababan en sus láminas (tympans) como <strong>arcos de horas desiguales</strong> junto a líneas de oración. Ejemplo: el <strong>astrolabio de Ibrāhīm ibn Saʿīd al‑Sahlī</strong>, Toledo, 459 H / 1067, con 5 láminas para 11 latitudes (La Meca, Toledo, Sevilla, Córdoba…) y araña de 24 estrellas; en el dorso, calendario zodiacal, cuadrado de sombras e inscripción cúfica.</p>
+          <p class="hp-src">Fuentes: Anderson (2020) <i>Muqarnas</i>; Qantara-Med; MAN Madrid.</p>
+        `
+      },
+      {
+        h: 'Las cinco oraciones por posición del sol',
+        html: `
+          <p>Definiciones (PrayTimes.org):</p>
+          <ul>
+            <li><strong>Fajr</strong>: sol a α bajo el horizonte antes de la salida.</li>
+            <li><strong>Dhuhr</strong>: tras el mediodía solar (suele sumarse un margen).</li>
+            <li><strong>Asr</strong>: sombra = <em>t</em> × objeto + sombra del mediodía; <em>t</em> = 1 (shafiʿí, malikí, hanbalí, jaʿfarí) o <em>t</em> = 2 (hanafí). Fórmula: A(t) = (1/15)·arccos[(sen(arccot(t + tan|φ−δ|)) − sen φ sen δ)/(cos φ cos δ)].</li>
+            <li><strong>Maghrib</strong>: puesta del sol (sunníes; margen 1–3 min).</li>
+            <li><strong>Isha</strong>: sol a β bajo el horizonte, o minutos fijos.</li>
+          </ul>
+          <p>Salida/puesta visibles: −0,833° (refracción + semidiámetro).</p>
+          <p class="hp-src">Fuentes: PrayTimes.org «Prayer Times Calculation» y «Calculation methods»</p>
+        `
+      },
+      {
+        h: 'Métodos de cálculo y altas latitudes',
+        html: `
+          <p>Principales métodos (ángulos Fajr / Isha):</p>
+          <ul>
+            <li><strong>MWL</strong> (Muslim World League): 18° / 17°.</li>
+            <li><strong>ISNA</strong> (Islamic Society of North America): 15° / 15°.</li>
+            <li><strong>Egipcio</strong> (Egyptian General Authority of Survey): 19,5° / 17,5°.</li>
+            <li><strong>Umm al‑Qura</strong> (La Meca): 18,5° / Isha = Maghrib + 90 min (120 min en Ramadán).</li>
+          </ul>
+          <p><strong>Altas latitudes</strong> (donde no hay noche astronómica): métodos «mitad de la noche», «un séptimo de la noche», «basado en el ángulo».</p>
+          <p><strong>Aviso obligatorio</strong>: para la práctica, consultar a la mezquita o autoridad religiosa local.</p>
+          <p>La <strong>fecha hijri de la app es tabular</strong> (ciclo de 30 años) y puede diferir 1–2 días de la observación lunar real.</p>
+          <p class="hp-src">Fuentes: PrayTimes.org «Calculation methods»; la app se comprobó contra la API de Aladhan en 4 ciudades.</p>
+        `
+      },
+      {
+        h: 'Reloj de sol de Ibn al‑Shāṭir (Mezquita de los Omeyas, Damasco)',
+        html: `
+          <p>Placa rectangular de mármol (~2 × 1 m), 773 H / 1371–1372, minarete norte. <strong>Gnomon paralelo al eje polar</strong> (inclinado ~33½°). Muestra horas desde la salida y hasta la puesta, respecto del mediodía y del Asr; un tercer cuadrante con gnomon vertical marcaba las horas estacionales. El original se rompió en tres al realinearlo (Muḥammad al‑Ṭanṭāwī, s. XIX), que hizo una copia exacta hoy en el minarete; los fragmentos originales están en el jardín del Museo Nacional de Damasco.</p>
+          <p class="hp-src">Fuentes: King (2007) <i>Biographical encyclopedia of astronomers</i>; Berggren (2001) <i>The Compendium</i>; ISMI MPIWG</p>
+        `
+      }
+    ],
+    en: [
+      {
+        h: 'Unequal hours (al‑sāʿāt al‑zamāniyya) and astrolabes',
+        html: `
+          <p>The day (sunrise–sunset) and night are each divided into <strong>12 unequal hours</strong> (<em>al‑sāʿāt al‑zamāniyya</em>). <strong>Astrolabes</strong> engraved them on their tympans as <strong>unequal‑hour arcs</strong> alongside prayer lines. Example: the <strong>astrolabe of Ibrāhīm ibn Saʿīd al‑Sahlī</strong>, Toledo, 459 AH / 1067 CE, with 5 plates for 11 latitudes (Mecca, Toledo, Seville, Cordoba…) and a 24‑star rete; on the back, zodiacal calendar, shadow square, and Kufic inscription.</p>
+          <p class="hp-src">Sources: Anderson (2020) <i>Muqarnas</i>; Qantara‑Med; MAN Madrid.</p>
+        `
+      },
+      {
+        h: 'The five prayers by solar position',
+        html: `
+          <p>Definitions (PrayTimes.org):</p>
+          <ul>
+            <li><strong>Fajr</strong>: sun at α below horizon before sunrise.</li>
+            <li><strong>Dhuhr</strong>: after solar noon (margin usually added).</li>
+            <li><strong>Asr</strong>: shadow = <em>t</em> × object + noon shadow; <em>t</em> = 1 (Shafiʿi, Maliki, Hanbali, Jaʿfari) or <em>t</em> = 2 (Hanafi). Formula: A(t) = (1/15)·arccos[(sin(arccot(t + tan|φ−δ|)) − sin φ sin δ)/(cos φ cos δ)].</li>
+            <li><strong>Maghrib</strong>: sunset (Sunnis; 1–3 min margin).</li>
+            <li><strong>Isha</strong>: sun at β below horizon, or fixed minutes.</li>
+          </ul>
+          <p>Visible sunrise/sunset: −0.833° (refraction + semidiameter).</p>
+          <p class="hp-src">Sources: PrayTimes.org «Prayer Times Calculation» and «Calculation methods»</p>
+        `
+      },
+      {
+        h: 'Calculation methods and high latitudes',
+        html: `
+          <p>Main methods (Fajr / Isha angles):</p>
+          <ul>
+            <li><strong>MWL</strong> (Muslim World League): 18° / 17°.</li>
+            <li><strong>ISNA</strong> (Islamic Society of North America): 15° / 15°.</li>
+            <li><strong>Egyptian</strong> (Egyptian General Authority of Survey): 19.5° / 17.5°.</li>
+            <li><strong>Umm al‑Qura</strong> (Mecca): 18.5° / Isha = Maghrib + 90 min (120 min in Ramadan).</li>
+          </ul>
+          <p><strong>High latitudes</strong> (where astronomical night does not occur): «middle of the night», «one‑seventh of the night», «angle‑based» methods.</p>
+          <p><strong>Mandatory notice</strong>: for practice, consult your local mosque or religious authority.</p>
+          <p>The app's <strong>Hijri date is tabular</strong> (30‑year cycle) and may differ by 1–2 days from actual lunar sighting.</p>
+          <p class="hp-src">Sources: PrayTimes.org «Calculation methods»; the app was checked against the Aladhan API in 4 cities.</p>
+        `
+      },
+      {
+        h: 'Ibn al‑Shāṭir\'s sundial (Umayyad Mosque, Damascus)',
+        html: `
+          <p>Rectangular marble plate (~2 × 1 m), 773 AH / 1371–1372 CE, north minaret. <strong>Gnomon parallel to the polar axis</strong> (inclined ~33½°). Shows hours from sunrise and to sunset, referenced to noon and Asr; a third quadrant with vertical gnomon marked seasonal hours. The original broke in three during realignment (Muḥammad al‑Ṭanṭāwī, 19th c.), who made an exact copy now on the minaret; original fragments are in the National Museum of Damascus garden.</p>
+          <p class="hp-src">Sources: King (2007) <i>Biographical encyclopedia of astronomers</i>; Berggren (2001) <i>The Compendium</i>; ISMI MPIWG</p>
+        `
+      }
+    ]
+  },
+
+  chinese: {
+    es: [
+      {
+        h: '12 shichen iguales y 100 ke (96 desde 1645): la parte fija',
+        html: `
+          <p>El día se divide en <strong>12 <em>shichen</em> (時辰) iguales y fijos</strong>, cada uno de 2 horas iguales modernas, centrados en las <strong>ramas terrestres</strong>: 子 (medianoche, 23–1 h), 丑, 寅, 卯, 辰, 巳, 午 (mediodía), 未, 申, 酉, 戌, 亥. Además, el día tiene <strong>100 <em>ke</em> (刻)</strong> (desde 1645, calendario Shixian, son 96 <em>ke</em>; brevemente 108 y 96 bajo los Liang). La app usa la <strong>hora solar aparente local</strong> para los <em>shichen</em> (el mediodía solar marca el centro del <em>shichen</em> 午).</p>
+          <p class="hp-src">Fuentes: Soma, Kawabata, Tanikawa (2004) <i>PASJ</i>; 《欽定續通志》卷一百二〈刻漏〉</p>
+        `
+      },
+      {
+        h: 'Las cinco vigilias nocturnas (geng) variables: la parte que cambia',
+        html: `
+          <p>Lo variable son las <strong>cinco vigilias de la noche (<em>geng</em> 更)</strong>, cada una de cinco <em>dian</em> (點). La noche de las vigilias va del <strong><em>hun</em> 昏</strong> (2,5 <em>ke</em> = 36 min después de la puesta) al <strong><em>dan/chen</em> 旦/晨</strong> (2,5 <em>ke</em> antes de la salida). Ese intervalo se divide en 5 <em>geng</em> iguales, que <strong>se alargan en invierno y se acortan en verano</strong>.</p>
+          <p>El mismo método se usó en <strong>Corea (Joseon)</strong> con el sistema <em>gyeongjeom</em> (varillas nocturnas intercambiables en la clepsidra).</p>
+          <p class="hp-src">Fuentes: Soma et al. (2004); Enciclopedia de la Cultura Coreana (gyeongjeom)</p>
+        `
+      },
+      {
+        h: 'Torre astronómica de Su Song (1088–1092) y su réplica en Taichung',
+        html: `
+          <p>La <strong>Torre astronómica de Su Song</strong> (水運儀象台), Kaifeng, iniciada en 1088 y terminada en 1092: esfera armilar, globo celeste y figuras que anunciaban la hora, movidas por agua con un escape; descrita en el <i>Xin Yixiang Fayao</i> (1094). <strong>Réplica funcional a escala real</strong> (≈12 m, 1994) en el <strong>National Museum of Natural Science, Taichung</strong> (Taiwán).</p>
+          <p class="hp-src">Fuentes: NMNS Taichung; Wikipedia «水運儀象台»</p>
+        `
+      },
+      {
+        h: 'Nota sobre el cálculo de la app',
+        html: `
+          <p>La app calcula los <em>shichen</em> usando la <strong>hora solar aparente local</strong> (el mediodía solar verdadero define el centro del <em>shichen</em> 午). Los <em>ke</em> se muestran en el sistema de 100 por día (14,4 min cada uno), vigente antes de 1645. Las <em>geng</em> se derivan del intervalo <em>hun</em>–<em>dan</em> calculado astronómicamente para la fecha y latitud dadas.</p>
+          <p class="hp-src">Fuentes: Meeus (1998); NOAA GML.</p>
+        `
+      }
+    ],
+    en: [
+      {
+        h: '12 equal shichen and 100 ke (96 from 1645): the fixed part',
+        html: `
+          <p>The day is divided into <strong>12 equal, fixed <em>shichen</em> (時辰)</strong>, each 2 modern hours, centred on the <strong>Earthly Branches</strong>: 子 (midnight, 23–1), 丑, 寅, 卯, 辰, 巳, 午 (noon), 未, 申, 酉, 戌, 亥. The day also has <strong>100 <em>ke</em> (刻)</strong> (from 1645, Shixian calendar, 96 <em>ke</em>; briefly 108 and 96 under the Liang). The app uses <strong>local apparent solar time</strong> for the <em>shichen</em> (solar noon marks the centre of the <em>shichen</em> 午).</p>
+          <p class="hp-src">Sources: Soma, Kawabata, Tanikawa (2004) <i>PASJ</i>; 《欽定續通志》卷一百二〈刻漏〉</p>
+        `
+      },
+      {
+        h: 'The five variable night watches (geng): the changing part',
+        html: `
+          <p>The variable part are the <strong>five night watches (<em>geng</em> 更)</strong>, each of five <em>dian</em> (點). The watch night runs from <strong><em>hun</em> 昏</strong> (2.5 <em>ke</em> = 36 min after sunset) to <strong><em>dan/chen</em> 旦/晨</strong> (2.5 <em>ke</em> before sunrise). This interval is divided into 5 equal <em>geng</em>, which <strong>lengthen in winter and shorten in summer</strong>.</p>
+          <p>The same method was used in <strong>Korea (Joseon)</strong> with the <em>gyeongjeom</em> system (interchangeable night rods in the clepsydra).</p>
+          <p class="hp-src">Sources: Soma et al. (2004); Encyclopedia of Korean Culture (gyeongjeom)</p>
+        `
+      },
+      {
+        h: 'Su Song\'s astronomical tower (1088–1092) and its Taichung replica',
+        html: `
+          <p><strong>Su Song's astronomical tower</strong> (水運儀象台), Kaifeng, begun 1088, completed 1092: armillary sphere, celestial globe, and automated figures driven by a water escapement; described in the <i>Xin Yixiang Fayao</i> (1094). <strong>Full‑scale working replica</strong> (≈12 m, 1994) at the <strong>National Museum of Natural Science, Taichung</strong> (Taiwan).</p>
+          <p class="hp-src">Sources: NMNS Taichung; Wikipedia «水運儀象台»</p>
+        `
+      },
+      {
+        h: 'Note on the app\'s calculation',
+        html: `
+          <p>The app computes <em>shichen</em> using <strong>local apparent solar time</strong> (true solar noon defines the centre of <em>shichen</em> 午). The <em>ke</em> are shown in the 100-per-day system (14.4 min each), in use before 1645. The <em>geng</em> are derived from the astronomically computed <em>hun</em>–<em>dan</em> interval for the given date and latitude.</p>
+          <p class="hp-src">Sources: Meeus (1998); NOAA GML.</p>
+        `
+      }
+    ]
+  }
+};

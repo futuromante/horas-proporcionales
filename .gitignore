@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+legacy-shaot/
+
+# Proceso interno de desarrollo (queda solo en el equipo de trabajo; no se publica)
+docs/PLAN.md
+docs/reportes/
+prompts/
+run-fase.sh
+opencode.json

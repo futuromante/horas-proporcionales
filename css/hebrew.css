@@ -1,0 +1,692 @@
+/**
+ * css/content.css
+ * Estilos para js/content/ (Aprender, Museo, Bibliografía)
+ * Variables CSS genéricas con fallback, mobile-first, RTL con propiedades lógicas.
+ * No toca css/style.css.
+ */
+
+:root {
+  /* Fallbacks si no están definidas en style.css */
+  --fg: #222;
+  --bg: #fff;
+  --muted: #666;
+  --accent: #b8860b;
+  --accent-strong: #9a7009;
+  --border: #ddd;
+  --card-bg: #fafafa;
+  --shadow: 0 2px 8px rgba(0,0,0,0.08);
+  --radius: 8px;
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+/* Modo oscuro (prefers-color-scheme) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #eee;
+    --bg: #1a1a1a;
+    --muted: #aaa;
+    --accent: #d4a843;
+    --accent-strong: #e6c06f;
+    --border: #333;
+    --card-bg: #242424;
+    --shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+}
+
+/* RTL support via logical properties */
+html[dir="rtl"] .learn-content,
+html[dir="rtl"] .museum-content,
+html[dir="rtl"] .bibliography-content {
+  direction: rtl;
+}
+
+/* ============================================================================
+   BASE TYPOGRAPHY & LAYOUT
+   ============================================================================ */
+
+.learn-content,
+.museum-content,
+.bibliography-content {
+  font-family: var(--font-sans);
+  color: var(--fg);
+  background: var(--bg);
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--space-md);
+}
+
+.learn-content h2,
+.museum-content h2,
+.bibliography-content h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: var(--space-xl) 0 var(--space-md);
+  color: var(--fg);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: var(--space-xs);
+}
+
+.learn-content h3,
+.museum-content h3,
+.bibliography-content h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: var(--space-lg) 0 var(--space-sm);
+  color: var(--fg);
+}
+
+.learn-content h4,
+.museum-content h4,
+.bibliography-content h4 {
+  font-size: 1rem;
+  font-weight: 500;
+  margin: var(--space-md) 0 var(--space-xs);
+  color: var(--muted);
+}
+
+.learn-content p,
+.museum-content p,
+.bibliography-content p {
+  margin: var(--space-sm) 0;
+}
+
+.learn-content a,
+.museum-content a,
+.bibliography-content a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.learn-content a:hover,
+.museum-content a:hover,
+.bibliography-content a:hover {
+  color: var(--accent-strong);
+}
+
+.learn-content ul,
+.learn-content ol,
+.museum-content ul,
+.museum-content ol,
+.bibliography-content ul,
+.bibliography-content ol {
+  margin: var(--space-sm) 0 var(--space-sm) var(--space-lg);
+  padding-left: var(--space-md);
+}
+
+html[dir="rtl"] .learn-content ul,
+html[dir="rtl"] .learn-content ol,
+html[dir="rtl"] .museum-content ul,
+html[dir="rtl"] .museum-content ol,
+html[dir="rtl"] .bibliography-content ul,
+html[dir="rtl"] .bibliography-content ol {
+  padding-right: var(--space-md);
+  padding-left: 0;
+}
+
+.learn-content li,
+.museum-content li,
+.bibliography-content li {
+  margin: var(--space-xs) 0;
+}
+
+.learn-content dl,
+.museum-content dl {
+  margin: var(--space-sm) 0;
+}
+
+.learn-content dt,
+.museum-content dt {
+  font-weight: 600;
+  margin-top: var(--space-sm);
+}
+
+.learn-content dd,
+.museum-content dd {
+  margin: 0 0 var(--space-xs) var(--space-md);
+  color: var(--muted);
+}
+
+html[dir="rtl"] .learn-content dd,
+html[dir="rtl"] .museum-content dd {
+  margin: 0 var(--space-md) var(--space-xs) 0;
+}
+
+.learn-content strong,
+.museum-content strong,
+.bibliography-content strong {
+  font-weight: 600;
+}
+
+/* ============================================================================
+   LEARN SECTIONS
+   ============================================================================ */
+
+.learn-section {
+  margin-bottom: var(--space-xl);
+}
+
+.example-box,
+.today-box,
+.school-box {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-md);
+  margin: var(--space-md) 0;
+  box-shadow: var(--shadow);
+}
+
+.today-box dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-xs) var(--space-md);
+  margin: 0;
+}
+
+.today-box dt {
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.today-box dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+}
+
+.sources-block {
+  margin-top: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--border);
+}
+
+.sources-block strong {
+  display: block;
+  margin-bottom: var(--space-xs);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.sources-list {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.sources-list li {
+  word-break: break-all;
+}
+
+/* Comparison table */
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--space-md) 0;
+  font-size: 0.9rem;
+}
+
+.comparison-table th,
+.comparison-table td {
+  border: 1px solid var(--border);
+  padding: var(--space-sm) var(--space-md);
+  text-align: start;
+}
+
+.comparison-table th {
+  background: var(--card-bg);
+  font-weight: 600;
+  color: var(--fg);
+}
+
+.comparison-table tr:nth-child(even) td {
+  background: var(--card-bg);
+}
+
+.comparison-table td:first-child {
+  font-weight: 500;
+}
+
+/* ============================================================================
+   ANIMATION (Sección E)
+   ============================================================================ */
+
+.animation-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  align-items: center;
+  margin: var(--space-md) 0;
+  padding: var(--space-md);
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.animation-controls label {
+  font-weight: 500;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.animation-controls input[type="range"] {
+  flex: 1;
+  min-width: 150px;
+  accent-color: var(--accent);
+}
+
+.animation-svg-wrapper {
+  width: 100%;
+  max-width: 800px;
+  aspect-ratio: 2 / 1;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin: var(--space-md) 0;
+}
+
+.animation-svg-wrapper svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.animation-values {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-lg);
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin: var(--space-sm) 0 var(--space-lg);
+}
+
+/* ============================================================================
+   MUSEUM GALLERY
+   ============================================================================ */
+
+.museum-header {
+  margin-bottom: var(--space-lg);
+  text-align: center;
+}
+
+.museum-subtitle {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: var(--space-xs);
+}
+
+.museum-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+@media (min-width: 640px) {
+  .museum-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .museum-gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.museum-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.museum-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+.museum-card-svg {
+  aspect-ratio: 4 / 3;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-sm);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.museum-card-svg svg {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  color: var(--fg); /* currentColor para trazos */
+}
+
+.museum-card-content {
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.museum-card-name {
+  margin: 0 0 var(--space-xs);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.museum-card-period,
+.museum-card-location {
+  margin: var(--space-xs) 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.museum-card-desc {
+  margin: var(--space-sm) 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.museum-card-how,
+.museum-card-sources {
+  margin-top: var(--space-sm);
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-sm);
+}
+
+.museum-card-how summary,
+.museum-card-sources summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--accent);
+  margin-bottom: var(--space-xs);
+  list-style: none;
+}
+
+.museum-card-how summary::-webkit-details-marker,
+.museum-card-sources summary::-webkit-details-marker {
+  display: none;
+}
+
+.museum-card-how summary::before,
+.museum-card-sources summary::before {
+  content: '▸ ';
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+.museum-card-how[open] summary::before,
+.museum-card-sources[open] summary::before {
+  transform: rotate(90deg);
+}
+
+.museum-card-how p,
+.museum-card-sources p {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.museum-card-sources ul {
+  margin: var(--space-xs) 0 0;
+  padding-left: var(--space-md);
+  font-size: 0.8rem;
+}
+
+html[dir="rtl"] .museum-card-sources ul {
+  padding-right: var(--space-md);
+  padding-left: 0;
+}
+
+.museum-card-where {
+  margin-top: var(--space-sm);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ============================================================================
+   BIBLIOGRAPHY
+   ============================================================================ */
+
+.bibliography-header {
+  margin-bottom: var(--space-lg);
+  text-align: center;
+}
+
+.bibliography-note {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-top: var(--space-xs);
+}
+
+.bibliography-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  justify-content: center;
+  margin-bottom: var(--space-lg);
+  padding: var(--space-sm);
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.bib-filter-btn {
+  padding: var(--space-xs) var(--space-sm);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--fg);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.bib-filter-btn:hover {
+  background: var(--bg);
+  border-color: var(--accent);
+}
+
+.bib-filter-btn.active {
+  background: var(--accent);
+  color: var(--bg);
+  border-color: var(--accent);
+}
+
+.bibliography-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bib-entry {
+  display: flex;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  margin-bottom: var(--space-xs);
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: background 0.15s;
+}
+
+.bib-entry:hover {
+  background: var(--bg);
+}
+
+.bib-number {
+  flex-shrink: 0;
+  width: 2.5em;
+  text-align: end;
+  font-weight: 600;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+html[dir="rtl"] .bib-number {
+  text-align: start;
+}
+
+.bib-text {
+  flex: 1;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.bib-text i {
+  font-style: italic;
+}
+
+.bib-text a {
+  color: var(--accent);
+}
+
+/* Type-specific subtle styling */
+.bib-type-classical .bib-number { color: #8b4513; }
+.bib-type-book .bib-number { color: #2e8b57; }
+.bib-type-article .bib-number { color: #4682b4; }
+.bib-type-museum .bib-number { color: #9932cc; }
+.bib-type-web .bib-number { color: #cd853f; }
+
+/* ============================================================================
+   VERIFIED NOTE (común)
+   ============================================================================ */
+
+.verified-note {
+  margin-top: var(--space-xl);
+  padding: var(--space-md);
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.verified-note a {
+  color: var(--accent);
+}
+
+/* ============================================================================
+   RESPONSIVE
+   ============================================================================ */
+
+@media (max-width: 480px) {
+  .learn-content,
+  .museum-content,
+  .bibliography-content {
+    padding: var(--space-sm);
+  }
+
+  .animation-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .animation-controls label {
+    text-align: center;
+  }
+
+  .today-box dl {
+    grid-template-columns: 1fr;
+  }
+
+  .today-box dd {
+    margin-bottom: var(--space-sm);
+  }
+
+  .museum-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .comparison-table {
+    font-size: 0.8rem;
+  }
+
+  .comparison-table th,
+  .comparison-table td {
+    padding: var(--space-xs) var(--space-sm);
+  }
+}
+
+/* ============================================================================
+   PRINT
+   ============================================================================ */
+
+@media print {
+  .animation-controls,
+  .bib-filter-btn,
+  .museum-card-how summary,
+  .museum-card-sources summary {
+    display: none;
+  }
+
+  .museum-card-how,
+  .museum-card-sources {
+    border-top: none;
+    padding-top: 0;
+  }
+
+  .museum-card-how p,
+  .museum-card-sources p {
+    display: block;
+  }
+
+  .learn-content,
+  .museum-content,
+  .bibliography-content {
+    max-width: none;
+  }
+}
+/* ───────── Reloj canónico (js/ui/clock.js) ───────── */
+.sz-clock { display: flex; flex-direction: column; align-items: center; gap: .5rem; padding: 1rem; }
+.sz-controls { display: flex; flex-wrap: wrap; gap: .75rem 1rem; justify-content: center; font-size: .95rem; }
+.sz-controls select { margin-inline-start: .25rem; padding: .3rem .4rem; border-radius: .4rem; max-width: 16rem; }
+.sz-dial-wrap { width: min(92vw, 420px); }
+.sz-dial { width: 100%; height: auto; display: block; }
+.sz-rim { fill: none; stroke: var(--accent, #b8860b); stroke-width: 2; opacity: .6; }
+.sz-sector { stroke: rgba(0,0,0,.08); stroke-width: .5; }
+.sz-tick-day { stroke: #8a6d1d; } .sz-tick-night { stroke: #c9d2ff; opacity: .7; }
+.sz-num-day { fill: #5c4510; font: 600 17px Georgia, "Frank Ruehl CLM", "Times New Roman", serif; }
+.sz-num-night { fill: #e9ecff; font: 600 17px Georgia, "Frank Ruehl CLM", "Times New Roman", serif; }
+.sz-horizon { stroke: var(--accent, #b8860b); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.sz-hand-line { stroke: #b23a1a; stroke-width: 3; stroke-linecap: round; }
+.sz-hand-tip.is-sun { fill: #f39c12; stroke: #b23a1a; stroke-width: 1.5; }
+.sz-hand-tip.is-moon { fill: #f1f3ff; stroke: #4a57a8; stroke-width: 1.5; }
+.sz-hub { fill: #b23a1a; }
+.sz-now { font: 600 1.45rem/1.3 Georgia, "Frank Ruehl CLM", serif; text-align: center; margin: .5rem 0 0; }
+.sz-civil, .sz-zc { font-variant-numeric: tabular-nums; font-size: 1.1rem; margin: 0; }
+.sz-lens, .sz-bounds, .sz-loc { text-align: center; margin: 0; opacity: .85; }
+.sz-note { max-width: 36rem; font-size: .9rem; opacity: .8; text-align: center; }
+.sz-warn { max-width: 36rem; padding: .75rem 1rem; border-radius: .5rem; border: 1px solid #e0a020; background: rgba(224,160,32,.12); text-align: center; }
+@media (prefers-color-scheme: dark) { .sz-rim { opacity: .9; } }
+.sz-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.sz-clock[hidden] { display: none; }
+.shabbat-prefs { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; margin: .5rem 0 1rem; }
+.shabbat-card, .shabbat-yt { border: 1px solid rgba(127,127,127,.3); border-radius: .75rem; padding: .75rem 1rem; margin-block: .75rem; }
+.shabbat-time { font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.shabbat-warning { padding: .75rem 1rem; border-radius: .5rem; background: rgba(224,160,32,.15); border: 1px solid #e0a020; font-weight: 600; }
+.learn-content table { display: block; max-width: 100%; overflow-x: auto; }
+.learn-content, .bibliography-content, .museum-content { overflow-wrap: anywhere; word-break: break-word; }
+.learn-content svg, .museum-content svg { max-width: 100%; height: auto; }
+.learn-content pre, .learn-content code { white-space: pre-wrap; }

@@ -1,0 +1,432 @@
+[
+ {
+  "date": "2027-01-02",
+  "title": "Parashat Shemot",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-01-09",
+  "title": "Parashat Vaera",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-01-16",
+  "title": "Parashat Bo",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-01-23",
+  "title": "Parashat Beshalach",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-01-30",
+  "title": "Parashat Yitro",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-02-06",
+  "title": "Parashat Mishpatim",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-02-13",
+  "title": "Parashat Terumah",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-02-20",
+  "title": "Parashat Tetzaveh",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-02-27",
+  "title": "Parashat Ki Tisa",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-03-06",
+  "title": "Parashat Vayakhel",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-03-13",
+  "title": "Parashat Pekudei",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-03-20",
+  "title": "Parashat Vayikra",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-03-22",
+  "title": "Erev Purim",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-03-23",
+  "title": "Purim",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-03-27",
+  "title": "Parashat Tzav",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-04-03",
+  "title": "Parashat Shmini",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-04-10",
+  "title": "Parashat Tazria",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-04-17",
+  "title": "Parashat Metzora",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-04-21",
+  "title": "Erev Pesach",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-04-22",
+  "title": "Pesach I",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-04-23",
+  "title": "Pesach II",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-04-24",
+  "title": "Pesach III (CH\u2019\u2019M)",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-04-25",
+  "title": "Pesach IV (CH\u2019\u2019M)",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-04-26",
+  "title": "Pesach V (CH\u2019\u2019M)",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-04-27",
+  "title": "Pesach VI (CH\u2019\u2019M)",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-04-28",
+  "title": "Pesach VII",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-04-29",
+  "title": "Pesach VIII",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-05-01",
+  "title": "Parashat Achrei Mot",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-05-08",
+  "title": "Parashat Kedoshim",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-05-15",
+  "title": "Parashat Emor",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-05-22",
+  "title": "Parashat Behar",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-05-29",
+  "title": "Parashat Bechukotai",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-06-05",
+  "title": "Parashat Bamidbar",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-06-10",
+  "title": "Erev Shavuot",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-06-11",
+  "title": "Shavuot I",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-06-12",
+  "title": "Shavuot II",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-06-19",
+  "title": "Parashat Nasso",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-06-26",
+  "title": "Parashat Beha\u2019alotcha",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-07-03",
+  "title": "Parashat Sh\u2019lach",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-07-10",
+  "title": "Parashat Korach",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-07-17",
+  "title": "Parashat Chukat-Balak",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-07-24",
+  "title": "Parashat Pinchas",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-07-31",
+  "title": "Parashat Matot-Masei",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-08-07",
+  "title": "Parashat Devarim",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-08-11",
+  "title": "Erev Tish\u2019a B\u2019Av",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-08-12",
+  "title": "Tish\u2019a B\u2019Av",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-08-14",
+  "title": "Parashat Vaetchanan",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-08-21",
+  "title": "Parashat Eikev",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-08-28",
+  "title": "Parashat Re\u2019eh",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-09-04",
+  "title": "Parashat Shoftim",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-09-11",
+  "title": "Parashat Ki Teitzei",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-09-18",
+  "title": "Parashat Ki Tavo",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-09-25",
+  "title": "Parashat Nitzavim-Vayeilech",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-10-01",
+  "title": "Erev Rosh Hashana",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-02",
+  "title": "Rosh Hashana 5788",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-03",
+  "title": "Rosh Hashana II",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-09",
+  "title": "Parashat Ha\u2019azinu",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-10-10",
+  "title": "Erev Yom Kippur",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-11",
+  "title": "Yom Kippur",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-15",
+  "title": "Erev Sukkot",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-16",
+  "title": "Sukkot I",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-17",
+  "title": "Sukkot II",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-18",
+  "title": "Sukkot III (CH\u2019\u2019M)",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-19",
+  "title": "Sukkot IV (CH\u2019\u2019M)",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-20",
+  "title": "Sukkot V (CH\u2019\u2019M)",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-21",
+  "title": "Sukkot VI (CH\u2019\u2019M)",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-22",
+  "title": "Sukkot VII (Hoshana Raba)",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-23",
+  "title": "Shmini Atzeret",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-24",
+  "title": "Simchat Torah",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-10-30",
+  "title": "Parashat Bereshit",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-11-06",
+  "title": "Parashat Noach",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-11-13",
+  "title": "Parashat Lech-Lecha",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-11-20",
+  "title": "Parashat Vayera",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-11-27",
+  "title": "Parashat Chayei Sara",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-12-04",
+  "title": "Parashat Toldot",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-12-11",
+  "title": "Parashat Vayetzei",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-12-18",
+  "title": "Parashat Vayishlach",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-12-24",
+  "title": "Chanukah: 1 Candle",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-12-25",
+  "title": "Parashat Vayeshev",
+  "cat": "parashat"
+ },
+ {
+  "date": "2027-12-25",
+  "title": "Chanukah: 2 Candles",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-12-26",
+  "title": "Chanukah: 3 Candles",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-12-27",
+  "title": "Chanukah: 4 Candles",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-12-28",
+  "title": "Chanukah: 5 Candles",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-12-29",
+  "title": "Chanukah: 6 Candles",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-12-30",
+  "title": "Chanukah: 7 Candles",
+  "cat": "holiday"
+ },
+ {
+  "date": "2027-12-31",
+  "title": "Chanukah: 8 Candles",
+  "cat": "holiday"
+ }
+]

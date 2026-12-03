@@ -1,0 +1,154 @@
+[
+ {
+  "g": "2026-11-29",
+  "hy": 5787,
+  "hm": "Kislev",
+  "hd": 19,
+  "events": [
+   "Parashat Vayeshev"
+  ]
+ },
+ {
+  "g": "2026-09-12",
+  "hy": 5787,
+  "hm": "Tishrei",
+  "hd": 1,
+  "events": [
+   "Rosh Hashana 5787"
+  ]
+ },
+ {
+  "g": "2026-09-11",
+  "hy": 5786,
+  "hm": "Elul",
+  "hd": 29,
+  "events": [
+   "Erev Rosh Hashana",
+   "Parashat Rosh Hashana"
+  ]
+ },
+ {
+  "g": "2027-02-08",
+  "hy": 5787,
+  "hm": "Adar I",
+  "hd": 1,
+  "events": [
+   "Rosh Chodesh Adar I",
+   "Parashat Terumah"
+  ]
+ },
+ {
+  "g": "2027-03-10",
+  "hy": 5787,
+  "hm": "Adar II",
+  "hd": 1,
+  "events": [
+   "Rosh Chodesh Adar II",
+   "Parashat Pekudei"
+  ]
+ },
+ {
+  "g": "2027-03-23",
+  "hy": 5787,
+  "hm": "Adar II",
+  "hd": 14,
+  "events": [
+   "Purim",
+   "Parashat Tzav"
+  ]
+ },
+ {
+  "g": "2027-04-22",
+  "hy": 5787,
+  "hm": "Nisan",
+  "hd": 15,
+  "events": [
+   "Pesach I"
+  ]
+ },
+ {
+  "g": "2024-03-11",
+  "hy": 5784,
+  "hm": "Adar II",
+  "hd": 1,
+  "events": [
+   "Rosh Chodesh Adar II",
+   "Parashat Pekudei"
+  ]
+ },
+ {
+  "g": "2024-04-23",
+  "hy": 5784,
+  "hm": "Nisan",
+  "hd": 15,
+  "events": [
+   "Pesach I"
+  ]
+ },
+ {
+  "g": "2000-01-01",
+  "hy": 5760,
+  "hm": "Tevet",
+  "hd": 23,
+  "events": [
+   "Molad Sh\u2019vat: Thursday, 6:40pm and 13 chalakim",
+   "Shabbat Mevarchim Chodesh Sh\u2019vat",
+   "Parashat Shemot"
+  ]
+ },
+ {
+  "g": "1990-10-01",
+  "hy": 5751,
+  "hm": "Tishrei",
+  "hd": 12,
+  "events": [
+   "Parashat Vezot Haberakhah"
+  ]
+ },
+ {
+  "g": "2030-09-28",
+  "hy": 5791,
+  "hm": "Tishrei",
+  "hd": 1,
+  "events": [
+   "Rosh Hashana 5791"
+  ]
+ },
+ {
+  "g": "2025-10-03",
+  "hy": 5786,
+  "hm": "Tishrei",
+  "hd": 11,
+  "events": [
+   "Parashat Ha\u2019azinu"
+  ]
+ },
+ {
+  "g": "2027-10-02",
+  "hy": 5788,
+  "hm": "Tishrei",
+  "hd": 1,
+  "events": [
+   "Rosh Hashana 5788"
+  ]
+ },
+ {
+  "g": "2023-09-16",
+  "hy": 5784,
+  "hm": "Tishrei",
+  "hd": 1,
+  "events": [
+   "Rosh Hashana 5784"
+  ]
+ },
+ {
+  "g": "1948-05-14",
+  "hy": 5708,
+  "hm": "Iyyar",
+  "hd": 5,
+  "events": [
+   "Parashat Kedoshim",
+   "20th day of the Omer"
+  ]
+ }
+]

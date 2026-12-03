@@ -1,0 +1,61 @@
+/* sw.js — generado por tools-gen-sw.mjs. Cachea todo para uso sin conexión. */
+const CACHE = 'horas-prop-202612021234';
+const ASSETS = [
+ "./",
+ "./index.html",
+ "./manifest.json",
+ "./css/app.css",
+ "./css/base.css",
+ "./css/hebrew.css",
+ "./js/app.js",
+ "./js/civs/canonical.js",
+ "./js/civs/chinese.js",
+ "./js/civs/common.js",
+ "./js/civs/hebrew/calendar-titles.js",
+ "./js/civs/hebrew/calendar-view.js",
+ "./js/civs/hebrew/clock.js",
+ "./js/civs/hebrew/dict-en.js",
+ "./js/civs/hebrew/dict-es.js",
+ "./js/civs/hebrew/dict-he.js",
+ "./js/civs/hebrew/index.js",
+ "./js/civs/hebrew/learn-shaot.js",
+ "./js/civs/hebrew/shabbat-view.js",
+ "./js/civs/hebrew/zmanim-view.js",
+ "./js/civs/hebrew/zone.js",
+ "./js/civs/islamic.js",
+ "./js/civs/japanese.js",
+ "./js/civs/registry.js",
+ "./js/civs/roman.js",
+ "./js/content/bibliography.js",
+ "./js/content/learn.js",
+ "./js/content/museum.js",
+ "./js/content/welcome.js",
+ "./js/core/astro.js",
+ "./js/core/canonical.js",
+ "./js/core/chinese.js",
+ "./js/core/hebcal.js",
+ "./js/core/islamic.js",
+ "./js/core/japanese.js",
+ "./js/core/roman.js",
+ "./js/core/temporal.js",
+ "./js/core/time.js",
+ "./js/core/zmanim.js",
+ "./js/data/cities.js",
+ "./js/data/tz-cities.js",
+ "./js/i18n/ui.js",
+ "./js/ui/compare-view.js",
+ "./js/ui/content-view.js",
+ "./js/ui/dial.js",
+ "./js/ui/location.js",
+ "./js/ui/ring24.js",
+ "./js/ui/svg.js",
+ "./js/ui/welcome-view.js",
+ "./icons/icon-192.png",
+ "./icons/icon-512.png"
+];
+self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting())); });
+self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener('fetch', (e) => {
+  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((r) => r || fetch(e.request).then((resp) => { const copy = resp.clone(); caches.open(CACHE).then((c) => c.put(e.request, copy)); return resp; }).catch(() => caches.match('./index.html'))));
+});
