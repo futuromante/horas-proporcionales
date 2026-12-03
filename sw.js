@@ -1,5 +1,5 @@
 /* sw.js — generado por tools-gen-sw.mjs. Cachea todo para uso sin conexión. */
-const CACHE = 'horas-prop-202612030620';
+const CACHE = 'horas-prop-202612030654';
 const ASSETS = [
  "./",
  "./index.html",
