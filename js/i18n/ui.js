@@ -10,7 +10,7 @@ export const UI = {
     appTitle: 'Horas proporcionales',
     appSubtitle: 'La hora a la medida de la luz',
     skip: 'Saltar al contenido',
-    nav: { welcome: 'Bienvenida', compare: 'Comparar', hebrew: 'Hebreo', roman: 'Romano', canonical: 'Griego y monástico', japanese: 'Japonés', islamic: 'Islámico', chinese: 'Chino', indian: 'Indias', maya: 'Maya', bibliography: 'Bibliografía', settings: 'Ajustes' },
+    nav: { welcome: 'Bienvenida', compare: 'Comparar', hebrew: 'Hebreo', roman: 'Romano', canonical: 'Griego y monástico', japanese: 'Japonés', islamic: 'Islámico', chinese: 'Chino', indian: 'India', maya: 'Maya', bibliography: 'Bibliografía', settings: 'Ajustes' },
     sec: { clock: 'Reloj', learn: 'Aprender', museum: 'Museo', zmanim: 'Zmanim', shabbat: 'Shabat', calendar: 'Calendario', prayers: 'Oraciones', date: 'Fecha romana', mayadate: 'Fechas', hindu: 'Hindú', sikh: 'Sikh', panchanga: 'Panchanga', offices: 'Horas canónicas' },
     lang: 'Idioma', theme: 'Tema', themeAuto: 'Automático', themeLight: 'Claro', themeDark: 'Oscuro',
     loc: {

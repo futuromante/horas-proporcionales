@@ -133,7 +133,7 @@ describe('nanakshahi — ida y vuelta y duración de los años', () => {
   });
 });
 
-describe('nanakshahi — integración en la pestaña Indias', () => {
+describe('nanakshahi — integración en la pestaña India', () => {
   test("secciones ['hindu', 'sikh', 'panchanga', 'learn'] y subpestaña Sikh rotulada en es y en", () => {
     assert.deepEqual(indian.sections, ['hindu', 'sikh', 'panchanga', 'learn']);
     assert.equal(UI.es.sec.sikh, 'Sikh');

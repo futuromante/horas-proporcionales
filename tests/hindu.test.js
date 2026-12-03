@@ -189,7 +189,7 @@ describe('hindu — caso polar', () => {
   });
 });
 
-describe('hindu — paridad i18n de la pestaña Indias', () => {
+describe('hindu — paridad i18n de la pestaña India', () => {
   test('LEARN.indian tiene las mismas 9 secciones en es y en (6 Hindú/Panchanga/Budista + 3 Sikh)', () => {
     const es = LEARN.indian.es;
     const en = LEARN.indian.en;

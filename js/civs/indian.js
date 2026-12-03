@@ -1,5 +1,5 @@
 /**
- * js/civs/indian.js — pestaña «Indias»: Hindú, Sikh, Panchanga y Aprender.
+ * js/civs/indian.js — pestaña «India»: Hindú, Sikh, Panchanga y Aprender.
  * Hindú: reloj de 4 yamas de día + 4 de noche, octavos y largo del día en
  * unidades fijas. Sikh: fechas del Nanakshahi ORIGINAL (2003). Panchanga:
  * cinco miembros a la salida del sol con js/core/panchanga.js.

@@ -389,7 +389,7 @@ export const BIBLIOGRAPHY = [
   },
 
   // ============================================================================
-  // INDIAS / HINDÚ — fuentes [F] del informe y transcripciones lunares verificadas.
+  // INDIA / HINDÚ — fuentes [F] del informe y transcripciones lunares verificadas.
   // (Sūrya-Siddhānta mencionado en Aprender, visto solo en fragmentos: NO va aquí)
   // ============================================================================
   {
@@ -444,7 +444,7 @@ export const BIBLIOGRAPHY = [
   },
 
   // ----------------------------------------------------------------------------
-  // INDIAS / SIKH — solo fuentes [F] de INFORME-fuentes-calendarios.md §2.4 y §8.
+  // INDIA / SIKH — solo fuentes [F] de INFORME-fuentes-calendarios.md §2.4 y §8.
   // La prensa sobre 2014 está marcada [S] en el informe: NO entra acá.
   // ----------------------------------------------------------------------------
   {
@@ -485,7 +485,7 @@ export const BIB_UI = {
     filter_japanese: 'Japonés',
     filter_islamic: 'Islámico',
     filter_chinese: 'Chino',
-    filter_indian: 'Indias',
+    filter_indian: 'India',
     filter_maya: 'Maya',
   },
   en: {

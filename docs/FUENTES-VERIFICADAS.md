@@ -72,7 +72,7 @@ Solo hechos marcados [F] en `docs/reportes/fuentes/INFORME-fuentes-calendarios.m
 - **Oráculos independientes agregados a `tests/maya.test.js`:** Xultun 10.3.0.0.0 = 1 Ajaw 3 Yaxk'in (889 d. C.) y Palenque 9.9.2.4.8 = 5 Lamat 1 Mol (27/07/615), nacimiento de Pakal 9.8.9.13.0 = 8 Ajaw 13 Pop (24/03/603), del `wp-Mesoamerican_Long_Count_calendar.wiki` (líneas 137 y 288); eclipse del 790, 9.17.19.13.16 = 5 Kib 14 Ch'en, del informe §3.1/§4.4 (la app escribe «K'ib'», grafía moderna). Los cuatro coinciden con el módulo con GMT 584283.
 - **Bibliografía:** la entrada de Kennett et al. 2013 se dejó literal como en el informe §8 (lista de autores con «… Haug, G. H.», título, «Scientific Reports, 3», «Artículo 1597» y DOI). No se citó ninguna fuente marcada [S].
 
-## 10. Indias — Hindú (etapa «Hindú 1», 3/12/2026)
+## 10. India — Hindú (etapa «Hindú 1», 3/12/2026)
 
 Hechos marcados [F] en `docs/reportes/fuentes/INFORME-fuentes-calendarios.md` (§2.1, §2.2, §2.3, §2.5, §4.1, §4.2 y §8); lo que allí figura como [S], «sin fuente» o incierto se consigna como tal y **no** entra en la bibliografía.
 
@@ -88,7 +88,7 @@ Hechos marcados [F] en `docs/reportes/fuentes/INFORME-fuentes-calendarios.md` (�
 - **Implementación:** `js/core/hindu.js` no contiene código de Reingold‑Dershowitz ni de Swiss Ephemeris; reutiliza `sunTimeUTC`, `cycleAt`, `unequalUnit` y `unitMs`. Los tests (`tests/hindu.test.js`) comprueban las unidades, la serie del Vedāṅga-jyotiṣa, los octavos, el cambio de vāra en la salida, los cuatro bordes de los yamas y el caso polar. Como oráculo externo de salida y puesta se usa `tests/fixtures/ref-web-horas.json` (Roma 21/6/2027, referencia de Aladhan con −0,833° = cenit 90.833°), con tolerancia de 2 min; coincide exactamente con `hinduBounds`. El valor del Vedāṅga para una fecha se calcula con n contado desde un solsticio aproximado al 21/12 (convención de la app, no una cita). `js/app.js` vuelve a llamar a `render()` cuando cambia el día (`startTick`), así que las tablas de «Hoy» se refrescan a medianoche sin tocar este módulo.
 - **Bibliografía [F, §8]:** Britannica Editors, «Hindu calendar»; Kauṭilya/Shamasastry 1915; India Meteorological Department, Positional Astronomy Centre, «Rashtriya Panchanga: Explanation»; Mandadi, Sooryanarayan & Ramasubramanian 2025; Gislén & Eade 2019; Eade 2000; Northern Illinois University (SEAsite), «Thai time system: Overview». No se agregó ninguna fuente marcada [S] ni el Sūrya-Siddhānta.
 
-## 11. Indias — Sikh (etapa «Sikh», 3/12/2026)
+## 11. India — Sikh (etapa «Sikh», 3/12/2026)
 
 Solo hechos marcados [F] en `docs/reportes/fuentes/INFORME-fuentes-calendarios.md` (§2.4, §2.5, §4.3 y §8). Lo que allí figura como [S] se consigna como tal y **no** entra en la bibliografía de la app.
 
@@ -106,7 +106,7 @@ Solo hechos marcados [F] en `docs/reportes/fuentes/INFORME-fuentes-calendarios.m
 - **Bibliografía [F, §8]:** Singh et al. 2020; Purewal (s. f.), *Gurbani and Nanakshahi calendar*; Sikh Missionary Society (s. f.), *Sikh Reht Maryada, Section Two*; The Sikh Encyclopedia (s. f.), *Pahare*, con la nota de autoría no confirmada del informe. No se agregó ninguna fuente [S] ni la wiki.
 - **Queda incierto:** la definición de «amanecer» para el Amrit Vela; si los pahar se usaron de hecho como partes proporcionales; la grafía de algunos nombres de meses en fuentes distintas; el estado del calendario SGPC después de 2014 (solo prensa); la autoría de la entrada «Pahare» de The Sikh Encyclopedia; la cronología del origen (informe: 1992/1998/2003; wiki: trabajo desde los años 60 y versión SGPC de 1999).
 
-## 12. Indias — Panchanga (etapa «Panchanga», 3/12/2026)
+## 12. India — Panchanga (etapa «Panchanga», 3/12/2026)
 
 Solo definiciones y nombres marcados [F] en `docs/reportes/fuentes/INFORME-fuentes-calendarios.md` (§2.1, §4.1 y §8) y en las páginas locales del IMD `imd-explanation.txt` e `imd-tithi-nakshatra.txt`. Las fórmulas son una implementación propia; no se consultó ni copió código de Reingold-Dershowitz ni Swiss Ephemeris.
 
