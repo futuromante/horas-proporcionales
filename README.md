@@ -24,7 +24,7 @@ Aplicación web (PWA instalable, funciona sin conexión, sin rastreo ni cuentas)
 
 Además: **Comparar** (todos los relojes en el mismo instante sobre las 24 h civiles), Bibliografía en APA 7, español e inglés (hebreo en la sección hebrea), modo claro y oscuro.
 
-**Enlace previsto:** <https://futuromante.github.io/horas-proporcionales/> (todavía no publicado).
+**Enlace:** <https://futuromante.github.io/horas-proporcionales/>.
 
 ### Ubicación
 1. Al abrir por primera vez se pide el GPS del navegador una sola vez.
@@ -81,7 +81,7 @@ A web app (installable PWA, works offline, no tracking, no accounts) about **pro
 
 Also: **Compare** (every clock at the same instant over the 24 civil hours), APA 7 bibliography, Spanish and English (Hebrew in the Hebrew section), light and dark themes.
 
-**Planned link:** <https://futuromante.github.io/horas-proporcionales/> (not published yet).
+**Live site:** <https://futuromante.github.io/horas-proporcionales/>.
 
 ### Location
 1. On first launch the browser GPS is requested once.
